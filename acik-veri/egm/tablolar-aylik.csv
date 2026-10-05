@@ -602,3 +602,70 @@
 2026-08,diger_ekip_faaliyetleri,Diğer İşlemler,11034
 2026-08,diger_ekip_faaliyetleri,Mülki Amire Sevk Edilen Sür. Sayısı,19
 2026-08,diger_ekip_faaliyetleri,Trafikten Men Edilen Araç Sayısı,206036
+2026-09,kaza_olus_sekli,Karşılıklı Çarpışma,1538
+2026-09,kaza_olus_sekli,Arkadan Çarpma,3320
+2026-09,kaza_olus_sekli,Yandan Çarpma,9757
+2026-09,kaza_olus_sekli,Yan Yana Çarpışma,564
+2026-09,kaza_olus_sekli,Duran Araca Çarpma,346
+2026-09,kaza_olus_sekli,Zincirleme Çarpışma,169
+2026-09,kaza_olus_sekli,Çoklu Çarpışma,179
+2026-09,kaza_olus_sekli,Engel/Cisim ile Çarpışma,1103
+2026-09,kaza_olus_sekli,Yayaya Çarpma,3475
+2026-09,kaza_olus_sekli,Hayvana Çarpma,133
+2026-09,kaza_olus_sekli,Devrilme/Savrulma/Takla,4499
+2026-09,kaza_olus_sekli,Yoldan Çıkma,2285
+2026-09,kaza_olus_sekli,Araçtan Insan Düşmesi,249
+2026-09,kaza_olus_sekli,Araçtan Cisim Düşmesi,10
+2026-09,kaza_olus_sekli,Park etmis araca çarpma,281
+2026-09,karisan_arac_sayisi,Tek Araçlı,10777
+2026-09,karisan_arac_sayisi,İki Araçlı,15473
+2026-09,karisan_arac_sayisi,Çok Araçlı,1658
+2026-09,kusur_unsurlari,SÜRÜCÜ,29764
+2026-09,kusur_unsurlari,YAYA,2383
+2026-09,kusur_unsurlari,YOLCU,217
+2026-09,kusur_unsurlari,ARAÇ,377
+2026-09,kusur_unsurlari,YOL,161
+2026-09,surucu_kusurlari,"Araç hızını yol, hava ve trafiğin gerektirdiği şartlara uydurmamak",10861
+2026-09,surucu_kusurlari,"Kavşak,geçit ve kaplamanın dar old.yerlerde geçiş önc.uymamak",5253
+2026-09,surucu_kusurlari,Şerit izleme ve değiştirme kural.uymamak,2746
+2026-09,surucu_kusurlari,Arkadan Çarpma,3010
+2026-09,surucu_kusurlari,Doğrultu Değiştirme (dönüş) kurallarına uymamak,2591
+2026-09,surucu_kusurlari,Manevraları düzenleyen genel şartlara uymamak,1320
+2026-09,surucu_kusurlari,Kırmızı ışık veya görevlinin dur işaretinde durmamak,576
+2026-09,surucu_kusurlari,Taşıt giremez trafik işareti bulunan yerlere girmek,963
+2026-09,surucu_kusurlari,Trafik güvenliği ile ilgili diğer kurallara uymamak,642
+2026-09,surucu_kusurlari,"Yaya ve okul geçitlerinde yavaşlamamak, yayalara geçiş hakkı vermemek",343
+2026-09,surucu_kusurlari,Alkollü olarak araç kullanmak,135
+2026-09,surucu_kusurlari,Aşırı hızla araç kullanmak,146
+2026-09,surucu_kusurlari,Geçme yasağı olan yerlerden geçmek,403
+2026-09,surucu_kusurlari,Hatalı şekilde veya yasak olan yerlere park etmek,138
+2026-09,surucu_kusurlari,DİĞER,637
+2026-09,karisan_arac_cinsi,Bisiklet,1035
+2026-09,karisan_arac_cinsi,At Arabası,4
+2026-09,karisan_arac_cinsi,Motorlu Bisiklet,4787
+2026-09,karisan_arac_cinsi,Motosiklet,10352
+2026-09,karisan_arac_cinsi,Otomobil,16960
+2026-09,karisan_arac_cinsi,Minibüs,840
+2026-09,karisan_arac_cinsi,Kamyonet,5144
+2026-09,karisan_arac_cinsi,Kamyon,693
+2026-09,karisan_arac_cinsi,Çekici,744
+2026-09,karisan_arac_cinsi,Otobüs,675
+2026-09,karisan_arac_cinsi,Traktör,323
+2026-09,karisan_arac_cinsi,Arazi Taşıtı,15
+2026-09,karisan_arac_cinsi,Özel Amaçlı,63
+2026-09,karisan_arac_cinsi,İş Makinesi,55
+2026-09,karisan_arac_cinsi,Ambulans,31
+2026-09,karisan_arac_cinsi,Tanker,10
+2026-09,karisan_arac_cinsi,Tren,5
+2026-09,karisan_arac_cinsi,Tramvay,4
+2026-09,karisan_arac_cinsi,Diğer,857
+2026-09,trafik_cezalari,Yayalara Uygulanan,395
+2026-09,trafik_cezalari,Yolculara Uygulanan,9823
+2026-09,trafik_cezalari,Sürücülere Uygulanan,395406
+2026-09,trafik_cezalari,Araç Plakasına Uygulanan,1954345
+2026-09,diger_ekip_faaliyetleri,Alkollü Olarak Araç Kullanan,21387
+2026-09,diger_ekip_faaliyetleri,100 Ceza Puanını Dolduran,694
+2026-09,diger_ekip_faaliyetleri,51. Madde (Hız İhlali),409
+2026-09,diger_ekip_faaliyetleri,Diğer İşlemler,11222
+2026-09,diger_ekip_faaliyetleri,Mülki Amire Sevk Edilen Sür. Sayısı,13
+2026-09,diger_ekip_faaliyetleri,Trafikten Men Edilen Araç Sayısı,205837
