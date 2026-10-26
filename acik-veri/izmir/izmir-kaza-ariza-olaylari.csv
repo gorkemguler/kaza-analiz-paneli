@@ -24659,3 +24659,424 @@
 2026-09-13,15:57,Arızalı araç,Yeşildere Caddesi,Bornova,Mobilya Mağaza Sonrası,
 2026-09-13,20:41,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Merkez,Marina Kavşak İçi,46
 2026-09-13,21:27,Maddi hasarlı,Akçay Caddesi,Gaziemir,Semt Garajı Hizası,
+2026-09-14,07:47,Yaralanmalı,Yeşildere Caddesi,Bornova,Atatürk Mask Hizası,34
+2026-09-14,08:29,Maddi hasarlı,Akçay Caddesi,Havalimanı,Gaziemir Migros KavşakYan Yolu,2
+2026-09-14,09:19,Maddi hasarlı,Homeros Bulvarı,Konak,Konak Tünel Öncesi,4
+2026-09-14,11:53,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Tramvay Durak Hizası,28
+2026-09-14,16:08,Maddi hasarlı,Akçay Caddesi,Konak,Serbest Bölge Alt Geçit Öncesi,42
+2026-09-14,16:38,Yaralanmalı,Mürselpaşa Bulvarı,Bornova,Özel Hastane Hizası,20
+2026-09-14,16:53,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Basmane Yol Ayrımı,5
+2026-09-14,17:29,Arızalı araç,Mürselpaşa Bulvarı,Karabağlar,DGM Köprü Sonrası,39
+2026-09-14,17:49,Maddi hasarlı,Anadolu Caddesi,Menemen,Çiğli İtfaiye Sonrası,16
+2026-09-14,18:15,Arızalı araç,Altınyol Caddesi,Merkez,Adnan Kahveci Köprü Öncesi,15
+2026-09-14,18:32,Arızalı araç,Konak Tüneli,Buca,Konak Tünel İçi,39
+2026-09-14,18:50,Arızalı araç,Ankara Caddesi,Merkez,Ege Üniversitesi Viyadük Üstü,7
+2026-09-14,21:37,Arızalı araç,Akçay Caddesi,Merkez,Gaziemir Alt Geçit,
+2026-09-14,22:37,Maddi hasarlı,Eşrefpaşa Caddesi,Çankaya,Cicipark Hizası,129
+2026-09-15,00:47,Maddi hasarlı,Anadolu Caddesi,Menemen,Ayyıldız Kavşak Sonrası,31
+2026-09-15,03:32,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Marina,Karantina Alt Geçit Öncesi,29
+2026-09-15,06:12,Maddi hasarlı,Altınyol Caddesi,Merkez,Meles DGM Köprü Öncesi,54
+2026-09-15,08:31,Arızalı araç,Konak Tüneli,Konak,Konak Tünel İçi,8
+2026-09-15,08:46,Yaralanmalı,Ankara Caddesi,Konak,Osman Kibar Tünel Öncesi,
+2026-09-15,10:22,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,İnciraltı,Küçükyalı Kavşak Öncesi,
+2026-09-15,11:27,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Sonrası,7
+2026-09-15,16:02,Maddi hasarlı,Gaziler Caddesi,Konak,Kemer Alt Geçit Öncesi,1
+2026-09-15,17:25,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Sonrası,
+2026-09-15,17:27,Yaralanmalı,Akçay Caddesi,Konak,Semt Garajı Hizası,38
+2026-09-15,18:12,Arızalı araç,Yeşildere Caddesi,Gaziemir,Tarihi Su Kemerleri Öncesi,24
+2026-09-16,09:20,Zincirleme,Anadolu Caddesi,Çiğli,Adnan Kahveci Köprü Sonrası,23
+2026-09-16,09:37,Maddi hasarlı,Akçay Caddesi,Havalimanı,Gaziemir Alt Geçit Öncesi,
+2026-09-16,14:24,Yaralanmalı,Fevzipaşa Bulvarı,Marina,Konak Pier Üst Geçit Sonrası,14
+2026-09-16,14:36,Yaralanmalı,Kamil Tunca Caddesi,Basmane,Atatürk Stadyum Öncesi,50
+2026-09-16,15:38,Maddi hasarlı,Yeşillik Caddesi,Konak,Kaymakkuyu Kavşak İçi,24
+2026-09-16,15:41,Arızalı araç,Yeşillik Caddesi,Konak,Kaymakkuyu Kavşak İçi,22
+2026-09-16,15:50,Maddi hasarlı,Akçay Caddesi,Karabağlar,Sarnıç Alt Geçit Sonrası,
+2026-09-16,17:28,Arızalı araç,Anadolu Caddesi,Merkez,Adnan Kahveci Köprü Sonrası,41
+2026-09-16,18:06,Maddi hasarlı,Anadolu Caddesi,Çiğli,Naldöken Köprü Öncesi,12
+2026-09-16,19:46,Arızalı araç,Altınyol Caddesi,Çiğli,Adnan Kahveci Köprü Öncesi,29
+2026-09-16,19:49,Arızalı araç,Anadolu Caddesi,Çiğli,Çok Katlı Pazar Yeri Hizası,42
+2026-09-16,19:52,Zincirleme,Homeros Bulvarı,Buca,Kavşak İçi,22
+2026-09-16,22:56,Arızalı araç,Ankara Caddesi,Merkez,Ege Üniversitesi Viyadük Üstü,
+2026-09-17,00:26,Yaralanmalı,Hasan Ali Yücel Bulvarı,Karşıyaka,Beşikçi Oğlu Cami Hizası,
+2026-09-17,07:08,Arızalı araç,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,6
+2026-09-17,09:38,Arızalı araç,Akçay Caddesi,Karabağlar,Sarnıç Alt Geçit Sonrası,25
+2026-09-17,14:03,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Üstü,9
+2026-09-17,14:41,Maddi hasarlı,Ankara Caddesi,Liman,Zafer Payzın,9
+2026-09-17,15:06,Maddi hasarlı,Akçay Caddesi,Merkez,ESBAŞ Alt Geçit İçi,29
+2026-09-17,15:31,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Su Kemerleri Öncesi,
+2026-09-17,15:35,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,17
+2026-09-17,16:08,Arızalı araç,Altınyol Caddesi,Merkez,Adnan Kahveci Köprü Sonrası,2
+2026-09-17,16:37,Maddi hasarlı,Anadolu Caddesi,Liman,Egemak Köprü Öncesi,61
+2026-09-17,16:41,Maddi hasarlı,Anadolu Caddesi,Çiğli,Turan Üst Geçit,24
+2026-09-17,17:17,Arızalı araç,Yeşildere Caddesi,Karabağlar,Mobilya Mağaza Öncesi,21
+2026-09-17,17:21,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Öncesi,20
+2026-09-17,17:39,Maddi hasarlı,Yeşildere Caddesi,Bornova,Mobilya Mağaza Öncesi,
+2026-09-17,17:46,Maddi hasarlı,Altınyol Caddesi,Merkez,Bayraklı Belediye Hizası,26
+2026-09-17,17:51,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,5
+2026-09-17,19:53,Arızalı araç,Altınyol Caddesi,Çiğli,Adnan Kahveci Öncesi,29
+2026-09-17,23:53,Zincirleme,Altınyol Caddesi,Merkez,Meles DGM Köprü Öncesi,
+2026-09-18,07:49,Maddi hasarlı,Ankara Caddesi,Bornova,Egemak Köprü Üstü,
+2026-09-18,07:55,Arızalı araç,Altınyol Caddesi,Merkez,Zafer Payzın Köprü Öncesi,
+2026-09-18,08:47,Arızalı araç,Gaziler Caddesi,Otogar,Kemer Alt Geçit İçi,11
+2026-09-18,09:03,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Güzelyalı Kavşak İçi,8
+2026-09-18,09:23,Maddi hasarlı,Akçay Caddesi,Gaziemir,Gaziemir Alt Geçit Sonrası,14
+2026-09-18,16:23,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Alt Geçit,28
+2026-09-18,17:39,Maddi hasarlı,Anadolu Caddesi,Çiğli,Soğukkuyu İlave Şerit Sonrası,19
+2026-09-18,18:00,Maddi hasarlı,Altınyol Caddesi,Merkez,Zafer Payzın,8
+2026-09-18,18:38,Arızalı araç,Ankara Caddesi,Liman,Osman Kibar Tünel Sonrası,47
+2026-09-19,00:36,Arızalı araç,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,
+2026-09-19,11:05,Maddi hasarlı,Yeşildere Caddesi,Gaziemir,Atatürk Mask Hizası,17
+2026-09-19,11:12,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Konak Alt Geçit Öncesi,13
+2026-09-19,11:36,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Tramvay Durak Hizası,2
+2026-09-19,13:25,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,3
+2026-09-19,13:47,Maddi hasarlı,Yeşillik Caddesi,Gaziemir,Yaşayanlar Kavşak Öncesi,52
+2026-09-19,13:48,Arızalı araç,Yeşillik Caddesi,Gaziemir,Yaşayanlar Kavşak Öncesi,51
+2026-09-19,14:39,Maddi hasarlı,Anadolu Caddesi,Çiğli,Turan Köprü Altı,
+2026-09-19,15:35,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Köprü Altı,23
+2026-09-19,16:01,Arızalı araç,Yeşildere Caddesi,Karabağlar,Su Kemerleri Öncesi,
+2026-09-19,16:32,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,
+2026-09-19,16:42,Arızalı araç,Altınyol Caddesi,Karşıyaka,Adnan Kahveci Köprü Öncesi,45
+2026-09-19,17:28,Maddi hasarlı,Ankara Caddesi,Merkez,Egemak Köprü Sonrası,55
+2026-09-20,12:46,Maddi hasarlı,Gazi Bulvarı,Konak,İtfaiye Kavşağı,16
+2026-09-20,13:15,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Mobilya Mağaza Önü,46
+2026-09-20,13:37,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Sonrası,59
+2026-09-20,14:31,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak Sonrası,
+2026-09-20,14:50,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,44
+2026-09-20,17:36,Arızalı araç,Konak Tüneli,Yeşildere,Konak Tünel İçi,33
+2026-09-20,18:48,Maddi hasarlı,Altınyol Caddesi,Karşıyaka,Meles Sonrası,45
+2026-09-20,18:49,Maddi hasarlı,Ankara Caddesi,Merkez,Egemak Köprü Öncesi,44
+2026-09-20,21:06,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Konak Alt Geçit İçi,126
+2026-09-20,23:41,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Öncesi,7
+2026-09-21,00:25,Yaralanmalı,Anadolu Caddesi,Çiğli,Çiğli İtfaiye Kavşağı,20
+2026-09-21,01:45,Yaralanmalı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,46
+2026-09-21,09:03,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Küçükyalı Kavşak Sonrası,51
+2026-09-21,09:54,Maddi hasarlı,Akçay Caddesi,Karabağlar,Optimum Alt Geçit Öncesi,4
+2026-09-21,11:05,Maddi hasarlı,Akçay Caddesi,Karabağlar,ESBAŞ Alt Geçit Sonrası,
+2026-09-21,11:12,Zincirleme,Anadolu Caddesi,Merkez,Bostanlı İtfaiye Hizası,5
+2026-09-21,12:07,Maddi hasarlı,Yeşillik Caddesi,Merkez,Paşaköprü Mezarlık,18
+2026-09-21,12:11,Maddi hasarlı,Anadolu Caddesi,Karşıyaka,Turan Köprü Sonrası,31
+2026-09-21,13:22,Yaralanmalı,Gazi Bulvarı,Basmane,Çankaya Kavşak Sonrası,30
+2026-09-21,13:41,Maddi hasarlı,Anadolu Caddesi,Çiğli,Naldöken Köprü Öncesi,27
+2026-09-21,14:19,Arızalı araç,Altınyol Caddesi,Merkez,Adnan Kahveci Köprü Öncesi,39
+2026-09-21,14:20,Maddi hasarlı,Anadolu Caddesi,Çiğli,Bayraklı Belediye Sonrası,14
+2026-09-21,14:33,Maddi hasarlı,Yeşillik Caddesi,Havalimanı,Paşaköprü Mezarlık,39
+2026-09-21,15:24,Arızalı araç,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,
+2026-09-21,15:41,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,25
+2026-09-21,16:06,Maddi hasarlı,Akçay Caddesi,Havalimanı,ESBAŞ Alt Geçit Öncesi,
+2026-09-21,16:09,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Konak Alt Geçit Öncesi,37
+2026-09-21,16:26,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,1
+2026-09-21,16:59,Arızalı araç,Akçay Caddesi,Merkez,Gaziemir Alt Geçit Sonrası,18
+2026-09-21,17:06,Maddi hasarlı,Akçay Caddesi,Merkez,Gaziemir Alt Geçit İçi,61
+2026-09-21,17:34,Arızalı araç,Akçay Caddesi,Havalimanı,ESBAŞ Alt Geçit Sonrası,
+2026-09-21,19:51,Maddi hasarlı,Anadolu Caddesi,Çiğli,Adnan Kahveci Köprü Öncesi,54
+2026-09-21,19:52,Maddi hasarlı,Konak Tüneli,Konak,Konak Tünel İçi,3
+2026-09-21,20:45,Maddi hasarlı,Anadolu Caddesi,Karşıyaka,Turan Üst Geçit Sonrası,73
+2026-09-22,07:35,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Sabancı Kültür Merkezi Öncesi,21
+2026-09-22,07:53,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Merkez,Karantina Alt Geçit İçi,33
+2026-09-22,10:00,Maddi hasarlı,Fatih Caddesi,Bayraklı,Vakıflar Kavşak İçi,36
+2026-09-22,11:26,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,18
+2026-09-22,12:39,Maddi hasarlı,Konak Tüneli,Konak,Konak Tünel İçi,
+2026-09-22,12:54,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,11
+2026-09-22,13:10,Maddi hasarlı,Anadolu Caddesi,Merkez,Turan Köprü Üstü,
+2026-09-22,15:15,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,11
+2026-09-22,15:43,Arızalı araç,Yeşildere Caddesi,Karabağlar,Mobilya Mağaza Öncesi,13
+2026-09-22,15:44,Maddi hasarlı,Akçay Caddesi,Havalimanı,Serbest Bölge Alt Geçit Sonrası,42
+2026-09-22,19:39,Maddi hasarlı,Yeşillik Caddesi,Gaziemir,Karabağlar Belediye Hizası,6
+2026-09-22,20:11,Maddi hasarlı,Anadolu Caddesi,Merkez,Katlı Pazaryeri Hizası,22
+2026-09-23,05:29,Maddi hasarlı,Altınyol Caddesi,Karşıyaka,Adnan Kahveci Köprü Öncesi,80
+2026-09-23,07:22,Arızalı araç,Anadolu Caddesi,Menemen,Ayyıldız Kavşak İçi,6
+2026-09-23,07:40,Arızalı araç,Yeşildere Caddesi,Gaziemir,Tepecik Köprü Üstü,2
+2026-09-23,09:46,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,2
+2026-09-23,12:33,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Küçükyalı Kavşak Sonrası,19
+2026-09-23,16:33,Arızalı araç,Altınyol Caddesi,Merkez,Adnan Kahveci Köprü Öncesi,66
+2026-09-23,16:48,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Karşısı,91
+2026-09-23,17:11,Maddi hasarlı,Ankara Caddesi,Merkez,Ege Üniversitesi Viyadük Üstü,4
+2026-09-23,18:29,Maddi hasarlı,Anadolu Caddesi,Menemen,Harmandalı Kavşak Öncesi,
+2026-09-23,18:43,Maddi hasarlı,Altınyol Caddesi,Karşıyaka,DGM Köprü Sonrası,6
+2026-09-23,21:23,Arızalı araç,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Üstü,
+2026-09-23,21:23,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,DGM Köprü Üstü,
+2026-09-24,15:35,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,5
+2026-09-24,18:25,Arızalı araç,Akçay Caddesi,Karabağlar,Gaziemir Alt Geçit Öncesi,17
+2026-09-24,19:48,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Buca,Konak Tüneller Öncesi,
+2026-09-24,20:33,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Basmane,Konak Alt Geçit Sonrası,33
+2026-09-24,21:07,Yaralanmalı,Anadolu Caddesi,Karşıyaka,Naldöken Köprü Öncesi,
+2026-09-25,07:34,Maddi hasarlı,Anadolu Caddesi,Karşıyaka,Turan Köprü Üstü,19
+2026-09-25,08:02,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Marina Kavşak Sonrası,25
+2026-09-25,16:10,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,BESAŞ Üst Geçit Öncesi,11
+2026-09-25,18:41,Arızalı araç,Akçay Caddesi,Havalimanı,Serbest Bölge Alt Geçit,7
+2026-09-25,18:42,Maddi hasarlı,Konak Tüneli,Buca,Konak Tünel İçi,11
+2026-09-25,19:48,Yaralanmalı,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Üstü,
+2026-09-25,20:06,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Üstü,6
+2026-09-25,21:30,Maddi hasarlı,Akçay Caddesi,Merkez,Semt Garaj Hizası,4
+2026-09-26,07:46,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,6
+2026-09-26,10:34,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,21
+2026-09-26,12:14,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,BESAŞ Üst Geçit Öncesi,17
+2026-09-26,14:50,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,22
+2026-09-26,14:51,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tarihi Su Kemerleri Öncesi,40
+2026-09-26,15:31,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,2
+2026-09-26,16:08,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Tramvay Durak Hizası,19
+2026-09-26,17:05,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Uçanyol Kavşak Sonrası,28
+2026-09-26,20:33,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Öncesi,31
+2026-09-26,21:51,Yaralanmalı,Anadolu Caddesi,Çiğli,Naldöken Köprü Öncesi,2
+2026-09-27,00:16,Yaralanmalı,Yeşildere Caddesi,Gaziemir,Ballıkuyu Üst Geçit Hizası,46
+2026-09-27,02:46,Yaralanmalı,Eşrefpaşa Caddesi,Üçyol,Konak Kestelli Eczacıbaşı Ortaokulu Hizası,37
+2026-09-27,06:38,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Konak Alt Geçit Öncesi,
+2026-09-27,08:58,Yaralanmalı,Halil Rıfat Paşa Caddesi,Sahil,Sahile Katılım Yolu,29
+2026-09-27,09:45,Zincirleme,Anadolu Caddesi,Merkez,Çiğli İtfaiye Kavşağı,15
+2026-09-27,10:01,Yaralanmalı,Akçay Caddesi,Merkez,Sarnıç Kavşak İçi,38
+2026-09-27,10:17,Maddi hasarlı,Altınyol Caddesi,Merkez,Meles Öncesi,14
+2026-09-27,13:04,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Küçükyalı Kavşak İçi,40
+2026-09-27,17:44,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Kavşak Sonrası,28
+2026-09-27,17:47,Arızalı araç,Akçay Caddesi,Havalimanı,Serbest Bölge Alt Geçit Öncesi,
+2026-09-28,07:08,Arızalı araç,Anadolu Caddesi,Çiğli,Naldöken Köprü Sonrası,12
+2026-09-28,13:12,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Konak Alt Geçit İçi,9
+2026-09-28,15:25,Arızalı araç,Akçay Caddesi,Havalimanı,Gaziemir Alt Geçit İçi,
+2026-09-28,16:27,Arızalı araç,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,1
+2026-09-28,17:42,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Karantina Alt Geçit İçi,21
+2026-09-28,18:15,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Kavşak Öncesi,
+2026-09-28,20:25,Yaralanmalı,Akçay Caddesi,Konak,Gediz Kavşağı,
+2026-09-29,11:17,Maddi hasarlı,Yeşildere Caddesi,Bornova,Atatürk Mask Hizası,39
+2026-09-29,13:54,Yaralanmalı,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Sonrası,19
+2026-09-29,13:56,Yaralanmalı,Akçay Caddesi,Merkez,Sarnıç Köprü Sonrası,18
+2026-09-29,16:09,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Özel Hastane Hizası,9
+2026-09-29,17:44,Arızalı araç,Gaziler Caddesi,Konak,Eşrefpaşa Hastane Öncesi,
+2026-09-29,17:56,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Sonrası,50
+2026-09-29,18:03,Arızalı araç,Anadolu Caddesi,Çiğli,Turan Köprü Hizası,17
+2026-09-29,18:45,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Karantina Alt Geçit İçi,5
+2026-09-29,22:24,Yaralanmalı,Yeşillik Caddesi,Gaziemir,Paşaköprü Kavşak İçi,7
+2026-09-30,07:35,Arızalı araç,Ankara Caddesi,Bornova,Zafer Payzın Köprü Öncesi,
+2026-09-30,08:19,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,7
+2026-09-30,08:21,Maddi hasarlı,Altınyol Caddesi,Merkez,Meles Köprü Hizası,6
+2026-09-30,08:27,Maddi hasarlı,Yeşildere Caddesi,Bornova,Mobilya Mağaza Hizası,
+2026-09-30,09:12,Arızalı araç,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Üstü,
+2026-09-30,09:50,Maddi hasarlı,Anadolu Caddesi,Konak,Adnan Kahveci Kavşak İçi,43
+2026-09-30,12:58,Maddi hasarlı,Anadolu Caddesi,Karşıyaka,Çiğli İtfaiye Hizası,9
+2026-09-30,14:53,Maddi hasarlı,Halil Rıfat Paşa Caddesi,Marina,Konak Tünel Sonrası,6
+2026-09-30,15:53,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,2
+2026-09-30,16:31,Arızalı araç,Şehitler Caddesi,Alsancak,Halkapınar Aktarma Köprü Üstü,20
+2026-09-30,16:46,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tarihi Su Kemerleri Öncesi,54
+2026-09-30,17:25,Yaralanmalı,Mithatpaşa Caddesi,Narlıdere,Balçova Kavşak Sonrası,50
+2026-09-30,18:15,Maddi hasarlı,Yeşillik Caddesi,Merkez,Paşaköprü Mezarlık Hizası,32
+2026-09-30,18:46,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Küçükyalı Kavşak Sonrası,
+2026-09-30,19:09,Maddi hasarlı,Gaziler Caddesi,Tepecik,Kemer Alt Geçit Sonrası,
+2026-09-30,20:03,Maddi hasarlı,Akçay Caddesi,Gaziemir,Serbest Bölge Alt Geçit,64
+2026-10-01,02:58,Yaralanmalı,Anadolu Caddesi,Merkez,Turan Köprü,108
+2026-10-01,10:03,Yaralanmalı,Altınyol Caddesi,Karşıyaka,Zafer Payzın Öncesi,33
+2026-10-01,12:17,Maddi hasarlı,Yeşildere Caddesi,Gaziemir,Su Kemerleri Öncesi,33
+2026-10-01,12:29,Maddi hasarlı,Akçay Caddesi,Havalimanı,Çevreyolu Sonrası,21
+2026-10-01,13:02,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Sonrası,6
+2026-10-01,15:28,Arızalı araç,Yeşildere Caddesi,Havalimanı,Buca Köprü Öncesi,22
+2026-10-01,16:21,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak Sonrası,40
+2026-10-01,16:37,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Fahretti Altay,Marina Kavşak Sonrası,48
+2026-10-01,18:35,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak Sonrası,18
+2026-10-01,19:50,Yaralanmalı,Yeşillik Caddesi,Konak,Kaymakkuyu Kavşak Öncesi,15
+2026-10-01,20:25,Arızalı araç,Konak Tüneli,Buca,Konak Tünel İçi,6
+2026-10-01,21:03,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Köprü Öncesi,15
+2026-10-02,07:22,Maddi hasarlı,Yeşildere Caddesi,Bornova,Atatürk Mask Hizası,8
+2026-10-02,09:19,Maddi hasarlı,Yeşildere Caddesi,Bornova,Hilal Köprü Öncesi,1
+2026-10-02,09:58,Maddi hasarlı,Akçay Caddesi,Havalimanı,ESBAŞ Alt Geçit Öncesi,6
+2026-10-02,13:46,Maddi hasarlı,Şehitler Caddesi,Bornova,Toprak Mahsülleri Önü,
+2026-10-02,16:15,Maddi hasarlı,Altınyol Caddesi,Çiğli,Bayraklı Belediye Hizası,5
+2026-10-02,17:46,Arızalı araç,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Öncesi,31
+2026-10-02,17:58,Maddi hasarlı,Anadolu Caddesi,Merkez,Turan Köprü Sonrası,20
+2026-10-02,20:11,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Hilal Köprü Üstü,21
+2026-10-03,00:01,Arızalı araç,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Üstü,
+2026-10-03,04:45,Yaralanmalı,Yeşillik Caddesi,Havalimanı,Paşaköprü Mezarlık Hizası,29
+2026-10-03,10:18,Maddi hasarlı,Ankara Caddesi,Merkez,Zafer Payzın Köprü,
+2026-10-03,13:52,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Basmane Ayrım Sonrası,10
+2026-10-03,14:39,Maddi hasarlı,Akçay Caddesi,Merkez,Gaziemir Alt Geçit İçi,9
+2026-10-03,14:58,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,32
+2026-10-03,19:06,Yaralanmalı,Ankara Caddesi,Bornova,Zafer Payzın Köprü Üstü,104
+2026-10-03,19:41,Maddi hasarlı,Ankara Caddesi,Merkez,Egemak Köprü Üstü,44
+2026-10-03,20:31,Zincirleme,Ankara Caddesi,Merkez,Egemak Köprü Üstü,9
+2026-10-04,00:28,Arızalı araç,Yeşildere Caddesi,Karabağlar,Tepecik Köprü Üstü,1
+2026-10-04,02:30,Maddi hasarlı,Yeşillik Caddesi,Merkez,Karabağlar Belediye Hizası,40
+2026-10-04,12:21,Yaralanmalı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Hizası,16
+2026-10-04,13:03,Zincirleme,Akçay Caddesi,Gaziemir,Serbest Bölge Alt Geçit,15
+2026-10-04,13:29,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Güzelyalı Kavşak İçi,32
+2026-10-04,15:35,Maddi hasarlı,Akçay Caddesi,Merkez,Gaziemir Alt Geçit Sonrası,2
+2026-10-04,15:35,Maddi hasarlı,Akçay Caddesi,Merkez,Sarnıç Alt Geçit Öncesi,
+2026-10-04,16:09,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Alt Geçit Sonrası,15
+2026-10-04,19:43,Yaralanmalı,Altınyol Caddesi,Merkez,Meles DGM Köprü Öncesi,29
+2026-10-04,22:46,Yaralanmalı,Mürselpaşa Bulvarı,Karabağlar,DGM Köprü Öncesi,16
+2026-10-04,23:02,Yaralanmalı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,116
+2026-10-05,07:41,Arızalı araç,Yeşildere Caddesi,Bornova,BESAŞ Üst Geçit Altı,11
+2026-10-05,08:16,Arızalı araç,Akçay Caddesi,Havalimanı,Çevreyolu Köprü Altı,37
+2026-10-05,10:17,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,13
+2026-10-05,17:06,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,32
+2026-10-05,17:27,Arızalı araç,Anadolu Caddesi,Çiğli,Turan Köprü Üstü,15
+2026-10-05,17:40,Arızalı araç,Yeşillik Caddesi,Merkez,Semt Garaj Hizası,12
+2026-10-05,17:44,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tarihi Su Kemerleri Hizası,16
+2026-10-05,18:34,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Konak,Güzelyalı Ayrım Öncesi,14
+2026-10-05,20:25,Yaralanmalı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,17
+2026-10-06,08:21,Maddi hasarlı,Kamil Tunca Caddesi,Merkez,Kartal Durak Hizası,32
+2026-10-06,08:23,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,14
+2026-10-06,09:05,Arızalı araç,Anadolu Caddesi,Merkez,10 Nisan Köprü Altı,28
+2026-10-06,09:06,Yaralanmalı,Anadolu Caddesi,Çiğli,Şemikler Kavşak Sonrası,22
+2026-10-06,09:07,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Karantina Alt Geçit İçi,5
+2026-10-06,09:27,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak Öncesi,15
+2026-10-06,13:13,Maddi hasarlı,Yeşillik Caddesi,Gaziemir,Gürçeşme Yol Ayrım,5
+2026-10-06,13:33,Zincirleme,Akçay Caddesi,Merkez,Gaziemir Alt Geçit Öncesi,12
+2026-10-06,14:41,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Alt Geçit,4
+2026-10-06,15:09,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Özel Hastane Hizası,18
+2026-10-06,16:01,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tepecik Köprü,12
+2026-10-06,16:12,Yaralanmalı,Yeşillik Caddesi,Merkez,Gediz Kavşağı,7
+2026-10-06,16:51,Arızalı araç,Ankara Caddesi,Liman,Egemak Köprü Üstü,32
+2026-10-06,17:21,Maddi hasarlı,Anadolu Caddesi,Liman,Turan Otobüs Durak Hizası,43
+2026-10-06,17:44,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Kavşak Öncesi,5
+2026-10-06,17:53,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Öncesi,1
+2026-10-06,18:20,Arızalı araç,Anadolu Caddesi,Karşıyaka,Turan Köprü Sonrası,15
+2026-10-07,00:08,Maddi hasarlı,İnönü Caddesi,Merkez,Fahrettin Altay Kavşak İçi,14
+2026-10-07,00:11,Yaralanmalı,Yeşildere Caddesi,Bornova,Su Kemerleri Sonrası,42
+2026-10-07,12:24,Maddi hasarlı,Şehitler Caddesi,Merkez,Halkapınar Aktarma Köprü Üstü,7
+2026-10-07,13:26,Maddi hasarlı,Yeşildere Caddesi,Bornova,Tarihi Su Kemerleri,42
+2026-10-07,13:48,Maddi hasarlı,Mürselpaşa Bulvarı,Karabağlar,Özel Hastane Hizası,67
+2026-10-07,15:09,Maddi hasarlı,Ankara Caddesi,Merkez,Egemak Köprü Sonrası,47
+2026-10-07,17:56,Maddi hasarlı,Anadolu Caddesi,Liman,Soğukkuyu Kavşak Sonrası,35
+2026-10-08,07:45,Zincirleme,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit,4
+2026-10-08,08:46,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Alt Geçit Sonrası,61
+2026-10-08,08:47,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası Ek Şerit,41
+2026-10-08,08:51,Maddi hasarlı,Anadolu Caddesi,Çiğli,Turan Üst Geçit Öncesi,74
+2026-10-08,09:02,Arızalı araç,Gaziler Caddesi,Altındağ,Kemer Alt Geçit Sonrası,8
+2026-10-08,09:57,Maddi hasarlı,Akçay Caddesi,Karabağlar,Gaziemir Alt Geçit Öncesi,
+2026-10-08,11:28,Maddi hasarlı,Akçay Caddesi,Merkez,Gaziemir Alt Geçit İçi,
+2026-10-08,19:03,Yaralanmalı,Yeşillik Caddesi,Gaziemir,Karabağlar Belediye Hizası,42
+2026-10-08,19:04,Arızalı araç,Mürselpaşa Bulvarı,Karabağlar,DGM Köprü Üstü,14
+2026-10-09,08:21,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,2
+2026-10-09,08:57,Maddi hasarlı,Anadolu Caddesi,Konak,Girne Köprü Altı,20
+2026-10-09,08:58,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Hilal Köprü Sonrası,4
+2026-10-09,09:29,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,DGM Köprü Sonrası,12
+2026-10-09,09:43,Arızalı araç,Yeşildere Caddesi,Gaziemir,Atatürk Mask Hizası,46
+2026-10-09,09:52,Maddi hasarlı,Ankara Caddesi,Liman,Egemak Köprü Öncesi,14
+2026-10-09,10:09,Arızalı araç,Yeşildere Caddesi,Gaziemir,Tepecik Köprü Üstü,1
+2026-10-09,11:12,Maddi hasarlı,Yeşillik Caddesi,Gaziemir,Paşaköprü Mezarlık Önü,39
+2026-10-09,12:04,Arızalı araç,Konak Tüneli,Yeşildere,Konak Tüneli,3
+2026-10-09,12:33,Yaralanmalı,Yeşillik Caddesi,Merkez,Paşaköprü Mezarlık Sonrası,34
+2026-10-09,13:23,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Hizası,
+2026-10-09,14:06,Zincirleme,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,
+2026-10-09,17:22,Maddi hasarlı,Üniversite Caddesi,Mahvel,Ege Üniversitesi Kavşak İçi,2
+2026-10-09,17:38,Arızalı araç,Anadolu Caddesi,Çiğli,İlave Şerit Sonrası,27
+2026-10-09,17:49,Maddi hasarlı,Altınyol Caddesi,Karşıyaka,Meles Deltası Öncesi,57
+2026-10-09,17:56,Maddi hasarlı,Anadolu Caddesi,Çiğli,Turan Otobüs Durak Sonrası,50
+2026-10-09,18:56,Arızalı araç,Akçay Caddesi,Havalimanı,Serbest Bölge Alt Geçit,38
+2026-10-09,18:56,Maddi hasarlı,Akçay Caddesi,Karabağlar,Gaziemir Alt Geçit Sonrası,39
+2026-10-10,01:23,Yaralanmalı,Şehitler Caddesi,Merkez,Halkapınar Aktarma Köprü Üstü,157
+2026-10-10,09:25,Maddi hasarlı,Akçay Caddesi,Merkez,Gaziemir Alt Geçit Öncesi,21
+2026-10-10,09:35,Maddi hasarlı,Altınyol Caddesi,Konak,Bayraklı Üst Geçit Altı,11
+2026-10-10,09:57,Arızalı araç,Altınyol Caddesi,Konak,Adnan Kahveci Köprü Altı,9
+2026-10-10,10:53,Maddi hasarlı,Akçay Caddesi,Havalimanı,Serbest Bölge Yan Yol,40
+2026-10-10,13:31,Arızalı araç,Konak Tüneli,Buca,Konak Tüneli,31
+2026-10-10,14:35,Maddi hasarlı,Akçay Caddesi,Konak,Serbest Bölge Alt Geçit,69
+2026-10-10,15:18,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Üst Geçit Öncesi,5
+2026-10-10,15:49,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Öncesi,4
+2026-10-10,16:35,Arızalı araç,Konak Tüneli,Yeşildere,Konak Tüneli,85
+2026-10-10,16:40,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Ballıkuyu Ayrımı,17
+2026-10-10,17:39,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Mobilya Mağaza Hizası,20
+2026-10-10,18:35,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,8
+2026-10-10,19:18,Maddi hasarlı,Anadolu Caddesi,Çiğli,Naldöken Köprü Sonrası,
+2026-10-10,23:09,Maddi hasarlı,Homeros Bulvarı,Buca,Bulvar Sonrası,79
+2026-10-10,23:37,Maddi hasarlı,Mürselpaşa Bulvarı,Karabağlar,Ekipler Köprü,11
+2026-10-11,12:47,Maddi hasarlı,Akçay Caddesi,Havalimanı,Sarnıç Kavşak İçi,14
+2026-10-11,15:28,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,10
+2026-10-11,19:38,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Kavşak İçi,13
+2026-10-11,20:53,Yaralanmalı,Yeşildere Caddesi,Bornova,Tarihi Su Kemerleri Hizası,14
+2026-10-12,08:55,Yaralanmalı,Şehitler Caddesi,Otogar,Halkapınar Köprü Öncesi,25
+2026-10-12,09:55,Yaralanmalı,Anadolu Caddesi,Liman,Belediye Hizası,20
+2026-10-12,10:28,Maddi hasarlı,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak İçi,97
+2026-10-12,12:06,Maddi hasarlı,Mürselpaşa Bulvarı,Karabağlar,DGM Köprü Sonrası,14
+2026-10-12,18:21,Yaralanmalı,Cumhuriyet Bulvarı,Karataş,AVM Sonrası,25
+2026-10-12,19:50,Maddi hasarlı,Akçay Caddesi,Havalimanı,Serbest Bölge Kavşak İçi,24
+2026-10-12,20:14,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Karataş Kavşak Sonrası,63
+2026-10-13,02:37,Yaralanmalı,Yeşillik Caddesi,Gaziemir,Paşaköprü Mezarlık Hizası,47
+2026-10-13,15:10,Arızalı araç,Yeşildere Caddesi,Gaziemir,Gürçeşme Yol Ayrım Öncesi,65
+2026-10-13,16:11,Arızalı araç,Yeşildere Caddesi,Bornova,BESAŞ Üst Geçit Sonrası,63
+2026-10-13,17:16,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,17
+2026-10-13,17:25,Arızalı araç,Mürselpaşa Bulvarı,Karabağlar,DGM Köprü Üstü,27
+2026-10-13,17:34,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Karantina Alt Geçit Sonrası,54
+2026-10-13,18:58,Arızalı araç,Altınyol Caddesi,Karşıyaka,Meles Sonrası,21
+2026-10-13,19:45,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Konak,Güzelyalı Kavşak Öncesi,
+2026-10-14,09:05,Arızalı araç,Anadolu Caddesi,Merkez,Turan Otobüs Durakları Sonrası,22
+2026-10-14,11:29,Zincirleme,Anadolu Caddesi,Liman,Çiğli İtfaiye,23
+2026-10-14,15:23,Arızalı araç,Konak Tüneli,Buca,Konak Tüneli,49
+2026-10-14,17:59,Maddi hasarlı,Yeşildere Caddesi,Bornova,Atatürk Mask Öncesi,18
+2026-10-14,18:15,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Marina Kavşak Sonrası,23
+2026-10-14,18:30,Arızalı araç,Gaziler Caddesi,Basmane,Kemer Alt Geçit Sonrası,
+2026-10-14,19:56,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,29
+2026-10-14,19:59,Maddi hasarlı,Anadolu Caddesi,Çiğli,Şemikler Kavşak Sonrası,27
+2026-10-14,20:46,Maddi hasarlı,Anadolu Caddesi,Merkez,Çiğli İtfaiye Kavşağı,23
+2026-10-15,09:10,Maddi hasarlı,Akçay Caddesi,Havalimanı,ESBAŞ Alt Geçit Öncesi,14
+2026-10-15,13:49,Maddi hasarlı,Altınyol Caddesi,Karşıyaka,Meles Deltası Öncesi,69
+2026-10-15,16:24,Arızalı araç,Anadolu Caddesi,Karşıyaka,Turan Otobüs Durakları,34
+2026-10-15,18:10,Arızalı araç,Yeşillik Caddesi,Merkez,Yaşayanlar Kavşak,46
+2026-10-16,08:14,Yaralanmalı,Doğuş Caddesi,Kaynaklar,Tınaztepe Kavşak Sonrası,66
+2026-10-16,10:52,Maddi hasarlı,Anadolu Caddesi,Çiğli,Ayyıldız Kavşağı,29
+2026-10-16,12:52,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,Hilal Köprü Üstü,150
+2026-10-16,16:02,Maddi hasarlı,Yeşillik Caddesi,Konak,Semt Garaj Hizası,28
+2026-10-16,16:28,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tarihi Su Kemerleri Öncesi,16
+2026-10-16,16:38,Maddi hasarlı,Yeşillik Caddesi,Merkez,Karabağlar Belediye Hizası,27
+2026-10-16,17:08,Arızalı araç,Anadolu Caddesi,Liman,Turan Otobüs Durakları Sonrası,75
+2026-10-16,18:25,Maddi hasarlı,Anadolu Caddesi,Çiğli,Çok Katlı Pazaryeri Hizası,
+2026-10-16,18:52,Arızalı araç,Anadolu Caddesi,Merkez,Ayyıldız Kavşağı,33
+2026-10-16,19:16,Arızalı araç,Mürselpaşa Bulvarı,Bornova,Hilal Köprü Sonrası,11
+2026-10-16,19:28,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,
+2026-10-16,19:51,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,24
+2026-10-17,14:03,Yaralanmalı,Mithatpaşa Caddesi,Merkez,Nizamiye Önü,36
+2026-10-17,14:05,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Hizası,11
+2026-10-17,15:17,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Üçkuyular Tramvay Karşısı,34
+2026-10-18,10:17,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Hizası,8
+2026-10-18,13:32,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,68
+2026-10-18,14:21,Maddi hasarlı,Anadolu Caddesi,Karşıyaka,Maltepe Kavşak İçi,120
+2026-10-18,15:23,Arızalı araç,Konak Tüneli,Yeşildere,Konak Tünel İçi,2
+2026-10-18,15:42,Arızalı araç,Konak Tüneli,Yeşildere,Konak Tünel İçi,3
+2026-10-18,16:28,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Atatürk Mask Hizası,18
+2026-10-18,16:39,Maddi hasarlı,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,5
+2026-10-18,18:14,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,6
+2026-10-18,18:16,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Alt Geçit İçi,
+2026-10-18,21:13,Zincirleme,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,8
+2026-10-19,07:38,Arızalı araç,Yeşildere Caddesi,Bornova,BESAŞ Üst Geçit Öncesi,
+2026-10-19,07:38,Arızalı araç,Ankara Caddesi,Bornova,Egemak Köprü Üstü,70
+2026-10-19,07:38,Arızalı araç,Yeşildere Caddesi,Bornova,BESAŞ Üst Geçit Öncesi,
+2026-10-19,07:38,Arızalı araç,Ankara Caddesi,Bornova,Egemak Köprü Üstü,70
+2026-10-19,09:06,Arızalı araç,Konak Tüneli,Konak,Konak Tünel Sonrası,18
+2026-10-19,09:06,Arızalı araç,Konak Tüneli,Konak,Konak Tünel Sonrası,18
+2026-10-19,09:56,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,55
+2026-10-19,09:56,Maddi hasarlı,Anadolu Caddesi,Merkez,Naldöken Köprü Sonrası,55
+2026-10-19,14:57,Maddi hasarlı,Ankara Caddesi,Kemalpaşa,Çevre Yolu Giriş Öncesi,41
+2026-10-19,14:57,Maddi hasarlı,Ankara Caddesi,Kemalpaşa,Çevre Yolu Giriş Öncesi,41
+2026-10-19,15:11,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Kavşak İçi,3
+2026-10-19,15:11,Maddi hasarlı,Akçay Caddesi,Karabağlar,Serbest Bölge Kavşak İçi,3
+2026-10-19,17:06,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Kavşak Öncesi,7
+2026-10-19,17:06,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Kavşak Öncesi,7
+2026-10-19,17:13,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tarihi Su Kemerleri,5
+2026-10-19,17:13,Maddi hasarlı,Yeşildere Caddesi,Karabağlar,Tarihi Su Kemerleri,5
+2026-10-19,19:39,Maddi hasarlı,Anadolu Caddesi,Merkez,Bayraklı Belediye Hizası,36
+2026-10-19,19:39,Maddi hasarlı,Anadolu Caddesi,Merkez,Bayraklı Belediye Hizası,36
+2026-10-19,19:45,Arızalı araç,Ankara Caddesi,Merkez,Ege Üniversitesi Viyadük Üstü,87
+2026-10-19,19:45,Arızalı araç,Ankara Caddesi,Merkez,Ege Üniversitesi Viyadük Üstü,87
+2026-10-19,21:40,Maddi hasarlı,Yeşillik Caddesi,Merkez,Yaşayanlar Kavşak,87
+2026-10-19,21:40,Maddi hasarlı,Yeşillik Caddesi,Merkez,Yaşayanlar Kavşak,87
+2026-10-20,02:04,Yaralanmalı,Mustafa Kemal Sahil Bulvarı,Konak,Karataş Kavşak Öncesi,67
+2026-10-20,08:32,Arızalı araç,Ankara Caddesi,Bornova,Zafer Payzın Köprü Üstü,17
+2026-10-20,08:48,Arızalı araç,Anadolu Caddesi,Merkez,Adnan Kahveci Köprü Sonrası,5
+2026-10-20,09:48,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit Sonrası,48
+2026-10-20,09:56,Maddi hasarlı,Ankara Caddesi,Merkez,Egemak Köprü Sonrası,40
+2026-10-20,09:59,Maddi hasarlı,Anadolu Caddesi,Menemen,Çiğli İtfaiye Hizası,38
+2026-10-20,13:49,Yaralanmalı,Anadolu Caddesi,Çiğli,Turan Otobüs Durakları Hizası,
+2026-10-20,14:01,Zincirleme,Mürselpaşa Bulvarı,Karabağlar,Hilal Köprü Öncesi,40
+2026-10-20,15:19,Maddi hasarlı,Ankara Caddesi,Liman,Ege Üniversitesi Viyadük Üstü,6
+2026-10-20,16:38,Maddi hasarlı,Akçay Caddesi,Karabağlar,Gaziemir Alt Geçit Sonrası,65
+2026-10-20,17:42,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Merkez,Göztepe Köprü Altı,31
+2026-10-20,19:47,Arızalı araç,Mustafa Kemal Sahil Bulvarı,Marina,Göztepe Tramvay Durağı,9
+2026-10-21,09:21,Maddi hasarlı,Akçay Caddesi,Merkez,Serbest Bölge Alt Geçit İçi,45
+2026-10-21,13:16,Arızalı araç,Yeşildere Caddesi,Karabağlar,BESAŞ Köprü Sonrası,
+2026-10-21,13:29,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,Hilal Köprü Öncesi,2
+2026-10-21,13:52,Maddi hasarlı,Akçay Caddesi,Havalimanı,Serbest Bölge Alt Geçit İçi,9
+2026-10-21,14:49,Maddi hasarlı,Mürselpaşa Bulvarı,Gaziemir,DGM Köprü Sonrası,13
+2026-10-21,14:59,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Öncesi,31
+2026-10-21,15:29,Maddi hasarlı,Ankara Caddesi,Liman,Zafer Payzın Öncesi,
+2026-10-21,19:07,Arızalı araç,Yeşildere Caddesi,Karabağlar,Tepecik Köprü,50
+2026-10-22,08:18,Arızalı araç,Mürselpaşa Bulvarı,Bornova,DGM Köprü Üstü,22
+2026-10-22,08:38,Arızalı araç,Yeşildere Caddesi,Bornova,Tepecik Köprü Üstü,2
+2026-10-22,13:15,Maddi hasarlı,Eskiizmir Caddesi,Eşrefpaşa,Köstence Köprü Sonrası,64
+2026-10-22,15:03,Arızalı araç,Konak Tüneli,Konak,Konak Tünel İçi,9
+2026-10-22,16:11,Arızalı araç,Anadolu Caddesi,Liman,Naldöken Köprü Sonrası,25

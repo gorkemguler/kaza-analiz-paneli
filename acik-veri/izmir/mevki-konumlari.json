@@ -4,7 +4,7 @@
   "konum": "Tepecik Köprü Üstü",
   "enlem": 38.42168,
   "boylam": 27.1531,
-  "olay": 1098,
+  "olay": 1111,
   "eslesme_uzakligi_km": 0.3
  },
  {
@@ -12,7 +12,7 @@
   "konum": "Hilal Köprü Üstü",
   "enlem": 38.42474,
   "boylam": 27.14908,
-  "olay": 1065,
+  "olay": 1069,
   "eslesme_uzakligi_km": 0.47
  },
  {
@@ -20,7 +20,7 @@
   "konum": "Serbest Bölge Alt Geçit İçi",
   "enlem": 38.33586,
   "boylam": 27.13397,
-  "olay": 582,
+  "olay": 590,
   "eslesme_uzakligi_km": 0.02
  },
  {
@@ -28,7 +28,7 @@
   "konum": "Gaziemir Alt Geçit İçi",
   "enlem": 38.31679,
   "boylam": 27.14045,
-  "olay": 580,
+  "olay": 584,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -36,7 +36,7 @@
   "konum": "Naldöken Köprü Sonrası",
   "enlem": 38.46651,
   "boylam": 27.12936,
-  "olay": 550,
+  "olay": 559,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -44,7 +44,7 @@
   "konum": "Tarihi Su Kemerleri Öncesi",
   "enlem": 38.40884,
   "boylam": 27.14858,
-  "olay": 388,
+  "olay": 392,
   "eslesme_uzakligi_km": 0
  },
  {
@@ -52,7 +52,7 @@
   "konum": "Konak Tüneli",
   "enlem": 38.41545,
   "boylam": 27.12787,
-  "olay": 375,
+  "olay": 379,
   "eslesme_uzakligi_km": 0.04
  },
  {
@@ -60,7 +60,7 @@
   "konum": "Naldöken Köprü Öncesi",
   "enlem": 38.46651,
   "boylam": 27.12936,
-  "olay": 316,
+  "olay": 321,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -76,7 +76,7 @@
   "konum": "Ege Üniversitesi Viyadük Üstü",
   "enlem": 38.46138,
   "boylam": 27.22944,
-  "olay": 267,
+  "olay": 273,
   "eslesme_uzakligi_km": 0.19
  },
  {
@@ -100,7 +100,7 @@
   "konum": "Turan Köprü Üstü",
   "enlem": 38.46735,
   "boylam": 27.14962,
-  "olay": 187,
+  "olay": 190,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -108,7 +108,7 @@
   "konum": "Semt Garajı Hizası",
   "enlem": 38.35739,
   "boylam": 27.13539,
-  "olay": 186,
+  "olay": 187,
   "eslesme_uzakligi_km": 0.06
  },
  {
@@ -116,7 +116,7 @@
   "konum": "Tarihi Su Kemerleri Hizası",
   "enlem": 38.40884,
   "boylam": 27.14858,
-  "olay": 173,
+  "olay": 175,
   "eslesme_uzakligi_km": 0
  },
  {
@@ -124,7 +124,7 @@
   "konum": "Karantina Alt Geçit İçi",
   "enlem": 38.40839,
   "boylam": 27.10796,
-  "olay": 163,
+  "olay": 167,
   "eslesme_uzakligi_km": 0.14
  },
  {
@@ -132,8 +132,16 @@
   "konum": "Kemer Alt Geçit İçi",
   "enlem": 38.42223,
   "boylam": 27.1504,
-  "olay": 142,
+  "olay": 143,
   "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Üst Geçit Öncesi",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 135,
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Yeşildere Caddesi",
@@ -144,19 +152,11 @@
   "eslesme_uzakligi_km": 0.15
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Üst Geçit Öncesi",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 134,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Küçükyalı Kavşak İçi",
   "enlem": 38.40706,
   "boylam": 27.10161,
-  "olay": 133,
+  "olay": 134,
   "eslesme_uzakligi_km": 0.08
  },
  {
@@ -172,7 +172,7 @@
   "konum": "Ayyıldız Kavşak İçi",
   "enlem": 38.48046,
   "boylam": 27.09152,
-  "olay": 127,
+  "olay": 128,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -184,6 +184,14 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Otobüs Durakları Sonrası",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 113,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Küçükyalı Kavşağı",
   "enlem": 38.40706,
@@ -192,19 +200,11 @@
   "eslesme_uzakligi_km": 0.08
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Otobüs Durakları Sonrası",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 111,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Karataş Kavşak İçi",
   "enlem": 38.41078,
   "boylam": 27.11988,
-  "olay": 110,
+  "olay": 111,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -212,8 +212,16 @@
   "konum": "Turan Üst Geçit Sonrası",
   "enlem": 38.46735,
   "boylam": 27.14962,
-  "olay": 108,
+  "olay": 109,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "Gaziemir Alt Geçit Sonrası",
+  "enlem": 38.32582,
+  "boylam": 27.13665,
+  "olay": 107,
+  "eslesme_uzakligi_km": 0.29
  },
  {
   "cadde": "Yeşildere Caddesi",
@@ -224,19 +232,11 @@
   "eslesme_uzakligi_km": 1.17
  },
  {
-  "cadde": "Akçay Caddesi",
-  "konum": "Gaziemir Alt Geçit Sonrası",
-  "enlem": 38.32582,
-  "boylam": 27.13665,
-  "olay": 102,
-  "eslesme_uzakligi_km": 0.29
- },
- {
   "cadde": "Anadolu Caddesi",
   "konum": "Çiğli İtfaiye Hizası",
   "enlem": 38.4944,
   "boylam": 27.06168,
-  "olay": 101,
+  "olay": 103,
   "eslesme_uzakligi_km": 0
  },
  {
@@ -244,7 +244,7 @@
   "konum": "Gaziemir Alt Geçit Öncesi",
   "enlem": 38.32582,
   "boylam": 27.13665,
-  "olay": 98,
+  "olay": 103,
   "eslesme_uzakligi_km": 0.29
  },
  {
@@ -260,7 +260,15 @@
   "konum": "Göztepe Kavşak İçi",
   "enlem": 38.4003,
   "boylam": 27.09155,
-  "olay": 96,
+  "olay": 97,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Güzelyalı Kavşak İçi",
+  "enlem": 38.39849,
+  "boylam": 27.0848,
+  "olay": 91,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -272,19 +280,11 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Güzelyalı Kavşak İçi",
-  "enlem": 38.39849,
-  "boylam": 27.0848,
-  "olay": 89,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Anadolu Caddesi",
   "konum": "Turan Otobüs Durakları Hizası",
   "enlem": 38.46735,
   "boylam": 27.14962,
-  "olay": 88,
+  "olay": 89,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -352,6 +352,14 @@
   "eslesme_uzakligi_km": 0.28
  },
  {
+  "cadde": "Akçay Caddesi",
+  "konum": "Serbest Bölge Alt Geçit",
+  "enlem": 38.33586,
+  "boylam": 27.13397,
+  "olay": 69,
+  "eslesme_uzakligi_km": 0.02
+ },
+ {
   "cadde": "Anadolu Caddesi",
   "konum": "Şemikler Kavşağı",
   "enlem": 38.4779,
@@ -372,16 +380,8 @@
   "konum": "Karantina Alt Geçit Sonrası",
   "enlem": 38.40839,
   "boylam": 27.10796,
-  "olay": 64,
+  "olay": 65,
   "eslesme_uzakligi_km": 0.14
- },
- {
-  "cadde": "Akçay Caddesi",
-  "konum": "Serbest Bölge Alt Geçit",
-  "enlem": 38.33586,
-  "boylam": 27.13397,
-  "olay": 61,
-  "eslesme_uzakligi_km": 0.02
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -404,8 +404,16 @@
   "konum": "Sarnıç Alt Geçit Sonrası",
   "enlem": 38.31171,
   "boylam": 27.143,
-  "olay": 56,
+  "olay": 58,
   "eslesme_uzakligi_km": 0.15
+ },
+ {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Tarihi Su Kemerleri",
+  "enlem": 38.40884,
+  "boylam": 27.14858,
+  "olay": 56,
+  "eslesme_uzakligi_km": 0
  },
  {
   "cadde": "Akçay Caddesi",
@@ -416,19 +424,11 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Yeşildere Caddesi",
-  "konum": "Tarihi Su Kemerleri",
-  "enlem": 38.40884,
-  "boylam": 27.14858,
-  "olay": 53,
-  "eslesme_uzakligi_km": 0
- },
- {
   "cadde": "Akçay Caddesi",
   "konum": "Sarnıç Alt Geçit Öncesi",
   "enlem": 38.31171,
   "boylam": 27.143,
-  "olay": 52,
+  "olay": 53,
   "eslesme_uzakligi_km": 0.15
  },
  {
@@ -464,6 +464,22 @@
   "eslesme_uzakligi_km": 0.32
  },
  {
+  "cadde": "Mürselpaşa Bulvarı",
+  "konum": "Hilal Köprü Öncesi",
+  "enlem": 38.42474,
+  "boylam": 27.14908,
+  "olay": 46,
+  "eslesme_uzakligi_km": 0.47
+ },
+ {
+  "cadde": "Yeşillik Caddesi",
+  "konum": "Gediz Kavşağı",
+  "enlem": 38.36185,
+  "boylam": 27.13735,
+  "olay": 46,
+  "eslesme_uzakligi_km": 0.61
+ },
+ {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Karantina Alt Geçit Çıkışı",
   "enlem": 38.40839,
@@ -480,12 +496,12 @@
   "eslesme_uzakligi_km": 0.51
  },
  {
-  "cadde": "Yeşillik Caddesi",
-  "konum": "Gediz Kavşağı",
-  "enlem": 38.36185,
-  "boylam": 27.13735,
-  "olay": 45,
-  "eslesme_uzakligi_km": 0.61
+  "cadde": "Akçay Caddesi",
+  "konum": "Sarnıç Kavşak İçi",
+  "enlem": 38.31143,
+  "boylam": 27.14218,
+  "olay": 46,
+  "eslesme_uzakligi_km": 0
  },
  {
   "cadde": "Altınyol Caddesi",
@@ -496,12 +512,12 @@
   "eslesme_uzakligi_km": 2.9
  },
  {
-  "cadde": "Akçay Caddesi",
-  "konum": "Sarnıç Kavşak İçi",
-  "enlem": 38.31143,
-  "boylam": 27.14218,
-  "olay": 44,
-  "eslesme_uzakligi_km": 0
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Konak Alt Geçit İçi",
+  "enlem": 38.41866,
+  "boylam": 27.12739,
+  "olay": 43,
+  "eslesme_uzakligi_km": 0.02
  },
  {
   "cadde": "Akçay Caddesi",
@@ -510,14 +526,6 @@
   "boylam": 27.13665,
   "olay": 42,
   "eslesme_uzakligi_km": 0.29
- },
- {
-  "cadde": "Mürselpaşa Bulvarı",
-  "konum": "Hilal Köprü Öncesi",
-  "enlem": 38.42474,
-  "boylam": 27.14908,
-  "olay": 41,
-  "eslesme_uzakligi_km": 0.47
  },
  {
   "cadde": "Altınyol Caddesi",
@@ -536,10 +544,10 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Konak Alt Geçit İçi",
-  "enlem": 38.41866,
-  "boylam": 27.12739,
+  "cadde": "Akçay Caddesi",
+  "konum": "Serbest Bölge Kavşak İçi",
+  "enlem": 38.33586,
+  "boylam": 27.13397,
   "olay": 41,
   "eslesme_uzakligi_km": 0.02
  },
@@ -560,12 +568,20 @@
   "eslesme_uzakligi_km": 1.4
  },
  {
-  "cadde": "Akçay Caddesi",
-  "konum": "Serbest Bölge Kavşak İçi",
-  "enlem": 38.33586,
-  "boylam": 27.13397,
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Köprü Sonrası",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
   "olay": 38,
-  "eslesme_uzakligi_km": 0.02
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Karantina Alt Geçit Öncesi",
+  "enlem": 38.40839,
+  "boylam": 27.10796,
+  "olay": 36,
+  "eslesme_uzakligi_km": 0.14
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -577,26 +593,18 @@
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Konak Alt Geçit Öncesi",
+  "enlem": 38.41887,
+  "boylam": 27.12775,
+  "olay": 36,
+  "eslesme_uzakligi_km": 0.05
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Göztepe Asma Köprü Sonrası",
   "enlem": 38.4003,
   "boylam": 27.09155,
   "olay": 36,
-  "eslesme_uzakligi_km": 0.01
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Karantina Alt Geçit Öncesi",
-  "enlem": 38.40839,
-  "boylam": 27.10796,
-  "olay": 35,
-  "eslesme_uzakligi_km": 0.14
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Köprü Sonrası",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 35,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -624,27 +632,11 @@
   "eslesme_uzakligi_km": 0.25
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Konak Alt Geçit Öncesi",
-  "enlem": 38.41887,
-  "boylam": 27.12775,
-  "olay": 33,
-  "eslesme_uzakligi_km": 0.05
- },
- {
-  "cadde": "Üniversite Caddesi",
-  "konum": "Ege Üniversitesi Acil Hizası",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
-  "olay": 32,
-  "eslesme_uzakligi_km": 1.11
- },
- {
   "cadde": "Altınyol Caddesi",
   "konum": "Bayraklı Üst Geçit Altı",
   "enlem": 38.4471,
   "boylam": 27.17144,
-  "olay": 32,
+  "olay": 33,
   "eslesme_uzakligi_km": 1.95
  },
  {
@@ -652,8 +644,16 @@
   "konum": "Gaziemir Alt Geçit",
   "enlem": 38.31679,
   "boylam": 27.14045,
-  "olay": 31,
+  "olay": 32,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Üniversite Caddesi",
+  "konum": "Ege Üniversitesi Acil Hizası",
+  "enlem": 38.45827,
+  "boylam": 27.21627,
+  "olay": 32,
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Şehitler Caddesi",
@@ -736,6 +736,14 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Mürselpaşa Bulvarı",
+  "konum": "Hilal Köprü Sonrası",
+  "enlem": 38.42474,
+  "boylam": 27.14908,
+  "olay": 27,
+  "eslesme_uzakligi_km": 0.47
+ },
+ {
   "cadde": "Cumhuriyet Bulvarı",
   "konum": "Konak Pier Hizası",
   "enlem": 38.42248,
@@ -782,14 +790,6 @@
   "boylam": 27.09155,
   "olay": 25,
   "eslesme_uzakligi_km": 0.01
- },
- {
-  "cadde": "Mürselpaşa Bulvarı",
-  "konum": "Hilal Köprü Sonrası",
-  "enlem": 38.42474,
-  "boylam": 27.14908,
-  "olay": 24,
-  "eslesme_uzakligi_km": 0.47
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -872,28 +872,36 @@
   "eslesme_uzakligi_km": 0.02
  },
  {
-  "cadde": "Akçay Caddesi",
-  "konum": "Sarnıç Kavşağı",
-  "enlem": 38.31171,
-  "boylam": 27.143,
-  "olay": 20,
-  "eslesme_uzakligi_km": 0.15
- },
- {
   "cadde": "Mürselpaşa Bulvarı",
   "konum": "Basmane Yol Ayrımı",
   "enlem": 38.42397,
   "boylam": 27.14471,
-  "olay": 20,
+  "olay": 21,
   "eslesme_uzakligi_km": 0.12
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Ayyıldız Kavşağı",
+  "enlem": 38.48046,
+  "boylam": 27.09152,
+  "olay": 21,
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Anadolu Caddesi",
   "konum": "Bostanlı İtfaiye Hizası",
   "enlem": 38.47005,
   "boylam": 27.1111,
-  "olay": 19,
+  "olay": 20,
   "eslesme_uzakligi_km": 1.82
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "Sarnıç Kavşağı",
+  "enlem": 38.31171,
+  "boylam": 27.143,
+  "olay": 20,
+  "eslesme_uzakligi_km": 0.15
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -905,10 +913,10 @@
  },
  {
   "cadde": "Anadolu Caddesi",
-  "konum": "Ayyıldız Kavşağı",
-  "enlem": 38.48046,
-  "boylam": 27.09152,
-  "olay": 19,
+  "konum": "Turan Otobüs Durakları",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 18,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -960,20 +968,20 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Otobüs Durakları",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 17,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Altınyol Caddesi",
   "konum": "Bayraklı Belediyesi Sonrası",
   "enlem": 38.4471,
   "boylam": 27.17144,
   "olay": 17,
   "eslesme_uzakligi_km": 1.95
+ },
+ {
+  "cadde": "Gaziler Caddesi",
+  "konum": "Kemer Alt Geçit Sonrası",
+  "enlem": 38.42223,
+  "boylam": 27.1504,
+  "olay": 17,
+  "eslesme_uzakligi_km": 0
  },
  {
   "cadde": "Caher Dudayev Bulvarı",
@@ -990,6 +998,14 @@
   "boylam": 27.06168,
   "olay": 17,
   "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Yeşillik Caddesi",
+  "konum": "Karabağlar Belediye Hizası",
+  "enlem": 38.38424,
+  "boylam": 27.13463,
+  "olay": 17,
+  "eslesme_uzakligi_km": 0.15
  },
  {
   "cadde": "Kemalpaşa Caddesi",
@@ -1046,6 +1062,14 @@
   "boylam": 27.10796,
   "olay": 15,
   "eslesme_uzakligi_km": 0.14
+ },
+ {
+  "cadde": "Şehitler Caddesi",
+  "konum": "Halkapınar Aktarma Köprü Üstü",
+  "enlem": 38.43406,
+  "boylam": 27.16854,
+  "olay": 15,
+  "eslesme_uzakligi_km": 0.08
  },
  {
   "cadde": "Liman Caddesi",
@@ -1112,14 +1136,6 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Gaziler Caddesi",
-  "konum": "Kemer Alt Geçit Sonrası",
-  "enlem": 38.42223,
-  "boylam": 27.1504,
-  "olay": 14,
-  "eslesme_uzakligi_km": 0
- },
- {
   "cadde": "Altınyol Caddesi",
   "konum": "Bayraklı Üst Geçit Hizası",
   "enlem": 38.4471,
@@ -1168,6 +1184,14 @@
   "eslesme_uzakligi_km": 0.04
  },
  {
+  "cadde": "Akçay Caddesi",
+  "konum": "Gediz Kavşağı",
+  "enlem": 38.36156,
+  "boylam": 27.13729,
+  "olay": 13,
+  "eslesme_uzakligi_km": 0.61
+ },
+ {
   "cadde": "Anadolu Caddesi",
   "konum": "Bayraklı Üst Geçit Sonrası",
   "enlem": 38.46504,
@@ -1182,14 +1206,6 @@
   "boylam": 27.12174,
   "olay": 13,
   "eslesme_uzakligi_km": 0.6
- },
- {
-  "cadde": "Yeşillik Caddesi",
-  "konum": "Karabağlar Belediye Hizası",
-  "enlem": 38.38424,
-  "boylam": 27.13463,
-  "olay": 13,
-  "eslesme_uzakligi_km": 0.15
  },
  {
   "cadde": "Eşrefpaşa Caddesi",
@@ -1232,14 +1248,6 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Şehitler Caddesi",
-  "konum": "Halkapınar Aktarma Köprü Üstü",
-  "enlem": 38.43406,
-  "boylam": 27.16854,
-  "olay": 12,
-  "eslesme_uzakligi_km": 0.08
- },
- {
   "cadde": "Kemalpaşa Caddesi",
   "konum": "Otogar Kavşağı",
   "enlem": 38.42833,
@@ -1264,12 +1272,12 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Akçay Caddesi",
-  "konum": "Gediz Kavşağı",
-  "enlem": 38.36156,
-  "boylam": 27.13729,
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Üst Geçit Öncesi",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
   "olay": 12,
-  "eslesme_uzakligi_km": 0.61
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
@@ -1278,6 +1286,14 @@
   "boylam": 27.09155,
   "olay": 12,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Konak Alt Geçit Sonrası",
+  "enlem": 38.41887,
+  "boylam": 27.12775,
+  "olay": 12,
+  "eslesme_uzakligi_km": 0.05
  },
  {
   "cadde": "Sarnıç Yolu",
@@ -1328,6 +1344,14 @@
   "eslesme_uzakligi_km": 0.47
  },
  {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Tepecik Köprü Sonrası",
+  "enlem": 38.42168,
+  "boylam": 27.1531,
+  "olay": 11,
+  "eslesme_uzakligi_km": 0.3
+ },
+ {
   "cadde": "Akçay Caddesi",
   "konum": "Gaziemir Alt Geçit Girişi",
   "enlem": 38.32582,
@@ -1352,28 +1376,12 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Üst Geçit Öncesi",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
-  "olay": 11,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Caher Dudayev Bulvarı",
   "konum": "Bilim Müzesi Hizası",
   "enlem": 38.47414,
   "boylam": 27.08221,
   "olay": 11,
   "eslesme_uzakligi_km": 0.01
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Konak Alt Geçit Sonrası",
-  "enlem": 38.41887,
-  "boylam": 27.12775,
-  "olay": 11,
-  "eslesme_uzakligi_km": 0.05
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -1392,12 +1400,28 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Ballıkuyu Üst Geçit Hizası",
+  "enlem": 38.41693,
+  "boylam": 27.15518,
+  "olay": 11,
+  "eslesme_uzakligi_km": 0.43
+ },
+ {
   "cadde": "Caher Dudayev Bulvarı",
   "konum": "Atakent Kavşak İçi",
   "enlem": 38.46772,
   "boylam": 27.08771,
   "olay": 11,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Konak Tüneli",
+  "konum": "Konak Tünel İçi",
+  "enlem": 38.41576,
+  "boylam": 27.12754,
+  "olay": 11,
+  "eslesme_uzakligi_km": 0.11
  },
  {
   "cadde": "Akçay Caddesi",
@@ -1408,12 +1432,12 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Yeşildere Caddesi",
-  "konum": "Tepecik Köprü Sonrası",
-  "enlem": 38.42168,
-  "boylam": 27.1531,
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Köprü",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
   "olay": 10,
-  "eslesme_uzakligi_km": 0.3
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Yeşillik Caddesi",
@@ -1434,10 +1458,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Acil Önü",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 10,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
@@ -1488,12 +1512,12 @@
   "eslesme_uzakligi_km": 0.12
  },
  {
-  "cadde": "Yeşildere Caddesi",
-  "konum": "Ballıkuyu Üst Geçit Hizası",
-  "enlem": 38.41693,
-  "boylam": 27.15518,
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Köprü Öncesi",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
   "olay": 10,
-  "eslesme_uzakligi_km": 0.43
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Ankara Caddesi",
@@ -1504,18 +1528,18 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Dedebaşı Üst Geçit Hizası",
-  "enlem": 38.4717,
-  "boylam": 27.10852,
-  "olay": 9,
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Karataş Kavşak Sonrası",
+  "enlem": 38.41046,
+  "boylam": 27.11886,
+  "olay": 10,
   "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Anadolu Caddesi",
-  "konum": "Turan Köprü",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
+  "konum": "Dedebaşı Üst Geçit Hizası",
+  "enlem": 38.4717,
+  "boylam": 27.10852,
   "olay": 9,
   "eslesme_uzakligi_km": 0.01
  },
@@ -1576,20 +1600,20 @@
   "eslesme_uzakligi_km": 0.08
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Köprü Öncesi",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
-  "olay": 9,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Gaziler Caddesi",
   "konum": "Tepecik Köprü Üstü",
   "enlem": 38.4227,
   "boylam": 27.1563,
   "olay": 9,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Maltepe Kavşak İçi",
+  "enlem": 38.49034,
+  "boylam": 27.06806,
+  "olay": 9,
+  "eslesme_uzakligi_km": 0.07
  },
  {
   "cadde": "Yeşildere Caddesi",
@@ -1606,6 +1630,14 @@
   "boylam": 27.06168,
   "olay": 9,
   "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Kavşak Öncesi",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
+  "olay": 9,
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "İnönü Caddesi",
@@ -1712,20 +1744,20 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Maltepe Kavşak İçi",
-  "enlem": 38.49034,
-  "boylam": 27.06806,
-  "olay": 8,
-  "eslesme_uzakligi_km": 0.07
- },
- {
   "cadde": "Akçay Caddesi",
   "konum": "Serbest bölge Alt Geçit İçi",
   "enlem": 38.33586,
   "boylam": 27.13397,
   "olay": 8,
   "eslesme_uzakligi_km": 0.02
+ },
+ {
+  "cadde": "Şehitler Caddesi",
+  "konum": "Halkapınar Köprü Öncesi",
+  "enlem": 38.43406,
+  "boylam": 27.16854,
+  "olay": 8,
+  "eslesme_uzakligi_km": 0.08
  },
  {
   "cadde": "Caher Dudayev Bulvarı",
@@ -1776,6 +1808,14 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Köprü Altı",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
+  "olay": 7,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Hasan Ali Yücel Bulvarı",
   "konum": "Bostanlı İskele Hizası",
   "enlem": 38.45486,
@@ -1802,16 +1842,24 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Kavşağı Öncesi",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 7,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Kamil Tunca Bulvarı",
   "konum": "Kartal Durağı Hizası",
   "enlem": 38.43231,
   "boylam": 27.19065,
+  "olay": 7,
+  "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Gaziler Caddesi",
+  "konum": "Kemer Alt Geçit Öncesi",
+  "enlem": 38.42223,
+  "boylam": 27.1504,
   "olay": 7,
   "eslesme_uzakligi_km": 0
  },
@@ -1848,6 +1896,14 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Yeşillik Caddesi",
+  "konum": "Paşaköprü Kavşak İçi",
+  "enlem": 38.36521,
+  "boylam": 27.13725,
+  "olay": 7,
+  "eslesme_uzakligi_km": 0.05
+ },
+ {
   "cadde": "Manas Bulvarı",
   "konum": "Smyrna Kavşak İçi",
   "enlem": 38.4611,
@@ -1862,14 +1918,6 @@
   "boylam": 27.06989,
   "olay": 7,
   "eslesme_uzakligi_km": 0
- },
- {
-  "cadde": "Şehitler Caddesi",
-  "konum": "Halkapınar Köprü Öncesi",
-  "enlem": 38.43406,
-  "boylam": 27.16854,
-  "olay": 7,
-  "eslesme_uzakligi_km": 0.08
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -1992,12 +2040,12 @@
   "eslesme_uzakligi_km": 0.29
  },
  {
-  "cadde": "Gaziler Caddesi",
-  "konum": "Kemer Alt Geçit Öncesi",
-  "enlem": 38.42223,
-  "boylam": 27.1504,
+  "cadde": "Altınyol Caddesi",
+  "konum": "Bayraklı Belediye Hizası",
+  "enlem": 38.4471,
+  "boylam": 27.17144,
   "olay": 6,
-  "eslesme_uzakligi_km": 0
+  "eslesme_uzakligi_km": 1.95
  },
  {
   "cadde": "Yeşildere Caddesi",
@@ -2088,19 +2136,43 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
-  "cadde": "Yeşillik Caddesi",
-  "konum": "Paşaköprü Kavşak İçi",
-  "enlem": 38.36521,
-  "boylam": 27.13725,
+  "cadde": "Üniversite Caddesi",
+  "konum": "Ege Üniversitesi Kavşak İçi",
+  "enlem": 38.45775,
+  "boylam": 27.20988,
   "olay": 6,
-  "eslesme_uzakligi_km": 0.05
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Karataş Kavşak Sonrası",
+  "konum": "Göztepe Tramvay Durak Hizası",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
+  "olay": 6,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Karataş Kavşak Öncesi",
   "enlem": 38.41046,
   "boylam": 27.11886,
   "olay": 6,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Küçükyalı Kavşak Sonrası",
+  "enlem": 38.40706,
+  "boylam": 27.10161,
+  "olay": 6,
+  "eslesme_uzakligi_km": 0.08
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Üst Geçit",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 5,
   "eslesme_uzakligi_km": 0.01
  },
  {
@@ -2150,14 +2222,6 @@
   "boylam": 27.15473,
   "olay": 5,
   "eslesme_uzakligi_km": 0.2
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Köprü Altı",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
-  "olay": 5,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -2240,6 +2304,14 @@
   "eslesme_uzakligi_km": 0.29
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Çiğli İtfaiye Kavşağı",
+  "enlem": 38.4944,
+  "boylam": 27.06168,
+  "olay": 5,
+  "eslesme_uzakligi_km": 0
+ },
+ {
   "cadde": "Altınyol Caddesi",
   "konum": "Alsancak Yol Ayrımı Öncesi",
   "enlem": 38.44261,
@@ -2320,14 +2392,6 @@
   "eslesme_uzakligi_km": 2.9
  },
  {
-  "cadde": "Üniversite Caddesi",
-  "konum": "Ege Üniversitesi Kavşak İçi",
-  "enlem": 38.45775,
-  "boylam": 27.20988,
-  "olay": 5,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Anadolu Caddesi",
   "konum": "Bostanlı İtfaiye Kavşak İçi",
   "enlem": 38.47005,
@@ -2345,27 +2409,11 @@
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Kavşak Öncesi",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
-  "olay": 5,
-  "eslesme_uzakligi_km": 0.01
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Konak Alt Geçit",
   "enlem": 38.41866,
   "boylam": 27.12739,
   "olay": 4,
   "eslesme_uzakligi_km": 0.02
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Üst Geçit",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 4,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
@@ -2496,6 +2544,14 @@
   "eslesme_uzakligi_km": 0
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Köprü Altı",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 4,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Ankara Caddesi",
   "konum": "Özkanlar Yol Ayrımı Hizası",
   "enlem": 38.45722,
@@ -2608,14 +2664,6 @@
   "eslesme_uzakligi_km": 0.18
  },
  {
-  "cadde": "Altınyol Caddesi",
-  "konum": "Bayraklı Belediye Hizası",
-  "enlem": 38.4471,
-  "boylam": 27.17144,
-  "olay": 4,
-  "eslesme_uzakligi_km": 1.95
- },
- {
   "cadde": "Akçay Caddesi",
   "konum": "Gaziemir Kavşağı Sonrası",
   "enlem": 38.32582,
@@ -2662,6 +2710,14 @@
   "boylam": 27.12095,
   "olay": 4,
   "eslesme_uzakligi_km": 0.05
+ },
+ {
+  "cadde": "Konak Tüneli",
+  "konum": "Konak Tünel Sonrası",
+  "enlem": 38.41576,
+  "boylam": 27.12754,
+  "olay": 4,
+  "eslesme_uzakligi_km": 0.11
  },
  {
   "cadde": "Halil Rıfat Paşa Caddesi",
@@ -2777,11 +2833,11 @@
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Karataş Kavşak Öncesi",
-  "enlem": 38.41046,
-  "boylam": 27.11886,
+  "konum": "Marina Kavşak Sonrası",
+  "enlem": 38.42254,
+  "boylam": 27.13104,
   "olay": 4,
-  "eslesme_uzakligi_km": 0.01
+  "eslesme_uzakligi_km": 1.26
  },
  {
   "cadde": "Altınyol Caddesi",
@@ -2920,6 +2976,14 @@
   "eslesme_uzakligi_km": 0.9
  },
  {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Hilal Köprü Öncesi",
+  "enlem": 38.42652,
+  "boylam": 27.15225,
+  "olay": 3,
+  "eslesme_uzakligi_km": 0.15
+ },
+ {
   "cadde": "Akçay Caddesi",
   "konum": "Esbaş Üst Geçit Altı",
   "enlem": 38.33674,
@@ -2974,14 +3038,6 @@
   "boylam": 27.1476,
   "olay": 3,
   "eslesme_uzakligi_km": 0.07
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Köprü Altı",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 3,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Menderes Caddesi",
@@ -3077,7 +3133,7 @@
   "enlem": 38.31029,
   "boylam": 27.1424,
   "olay": 3,
-  "eslesme_uzakligi_km": 2.08
+  "eslesme_uzakligi_km": 2.13
  },
  {
   "cadde": "Liman Caddesi",
@@ -3190,6 +3246,14 @@
   "boylam": 27.17074,
   "olay": 3,
   "eslesme_uzakligi_km": 1.94
+ },
+ {
+  "cadde": "Halil Rıfat Paşa Caddesi",
+  "konum": "Konak Tünel Sonrası",
+  "enlem": 38.41537,
+  "boylam": 27.12828,
+  "olay": 3,
+  "eslesme_uzakligi_km": 0.18
  },
  {
   "cadde": "Yeşillik Caddesi",
@@ -3336,6 +3400,14 @@
   "eslesme_uzakligi_km": 2.9
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Bayraklı Belediye Hizası",
+  "enlem": 38.46504,
+  "boylam": 27.16332,
+  "olay": 3,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Ankara Caddesi",
   "konum": "Naldöken Kavşağı Sonrası",
   "enlem": 38.45276,
@@ -3362,8 +3434,8 @@
  {
   "cadde": "Ankara Caddesi",
   "konum": "Manisa Kavşak İçi",
-  "enlem": 38.46207,
-  "boylam": 27.22599,
+  "enlem": 38.46205,
+  "boylam": 27.22594,
   "olay": 3,
   "eslesme_uzakligi_km": 0.07
  },
@@ -3426,8 +3498,8 @@
  {
   "cadde": "Ankara Caddesi",
   "konum": "Türkan Özilhan Devlet Hastanesi Viyadük Üstü",
-  "enlem": 38.45792,
-  "boylam": 27.25094,
+  "enlem": 38.45788,
+  "boylam": 27.25095,
   "olay": 3,
   "eslesme_uzakligi_km": 0.03
  },
@@ -3469,7 +3541,7 @@
   "enlem": 38.31029,
   "boylam": 27.1424,
   "olay": 3,
-  "eslesme_uzakligi_km": 2.08
+  "eslesme_uzakligi_km": 2.13
  },
  {
   "cadde": "Cemal Gürsel Caddesi",
@@ -3513,19 +3585,35 @@
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Tramvay Durak Hizası",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
+  "konum": "Güzelyalı Kavşak Öncesi",
+  "enlem": 38.39849,
+  "boylam": 27.0848,
   "olay": 3,
   "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Küçükyalı Kavşak Sonrası",
+  "konum": "Küçükyalı Kavşak Öncesi",
   "enlem": 38.40706,
   "boylam": 27.10161,
   "olay": 3,
   "eslesme_uzakligi_km": 0.08
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "ESBAŞ Alt Geçit Sonrası",
+  "enlem": 38.33674,
+  "boylam": 27.13382,
+  "olay": 3,
+  "eslesme_uzakligi_km": 0.02
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "ESBAŞ Alt Geçit Öncesi",
+  "enlem": 38.33674,
+  "boylam": 27.13382,
+  "olay": 3,
+  "eslesme_uzakligi_km": 0.02
  },
  {
   "cadde": "Mürselpaşa Bulvarı",
@@ -3630,14 +3718,6 @@
   "boylam": 27.17253,
   "olay": 2,
   "eslesme_uzakligi_km": 0.91
- },
- {
-  "cadde": "Yeşildere Caddesi",
-  "konum": "Hilal Köprü Öncesi",
-  "enlem": 38.42652,
-  "boylam": 27.15225,
-  "olay": 2,
-  "eslesme_uzakligi_km": 0.15
  },
  {
   "cadde": "Halide Edip Adıvar Caddesi",
@@ -4168,12 +4248,20 @@
   "eslesme_uzakligi_km": 0.21
  },
  {
+  "cadde": "Gazi Bulvarı",
+  "konum": "İtfaiye Kavşağı",
+  "enlem": 38.42444,
+  "boylam": 27.13217,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.86
+ },
+ {
   "cadde": "Akçay Caddesi",
   "konum": "Havalimanı Kavşağı Sonrası",
   "enlem": 38.31029,
   "boylam": 27.1424,
   "olay": 2,
-  "eslesme_uzakligi_km": 2.08
+  "eslesme_uzakligi_km": 2.13
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
@@ -4240,6 +4328,14 @@
   "eslesme_uzakligi_km": 0.03
  },
  {
+  "cadde": "Ankara Caddesi",
+  "konum": "Zafer Payzın",
+  "enlem": 38.44619,
+  "boylam": 27.17581,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.17
+ },
+ {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Köprü Durağı Hizası",
   "enlem": 38.4058,
@@ -4270,22 +4366,6 @@
   "boylam": 27.25522,
   "olay": 2,
   "eslesme_uzakligi_km": 0.25
- },
- {
-  "cadde": "Konak Tüneli",
-  "konum": "Konak Tünel Sonrası",
-  "enlem": 38.41576,
-  "boylam": 27.12754,
-  "olay": 2,
-  "eslesme_uzakligi_km": 0.11
- },
- {
-  "cadde": "Halil Rıfat Paşa Caddesi",
-  "konum": "Konak Tünel Sonrası",
-  "enlem": 38.41537,
-  "boylam": 27.12828,
-  "olay": 2,
-  "eslesme_uzakligi_km": 0.18
  },
  {
   "cadde": "Eşrefpaşa Caddesi",
@@ -4344,14 +4424,6 @@
   "eslesme_uzakligi_km": 0.43
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Çiğli İtfaiye Kavşağı",
-  "enlem": 38.4944,
-  "boylam": 27.06168,
-  "olay": 2,
-  "eslesme_uzakligi_km": 0
- },
- {
   "cadde": "Eşrefpaşa Caddesi",
   "konum": "Çankaya Kavşağı Öncesi",
   "enlem": 38.41995,
@@ -4408,6 +4480,14 @@
   "eslesme_uzakligi_km": 0.01
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Çiğli İtfaiye Sonrası",
+  "enlem": 38.4944,
+  "boylam": 27.06168,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0
+ },
+ {
   "cadde": "Caher Dudayev Bulvarı",
   "konum": "Bilim Müzesi Tramvay Durağı Hizası",
   "enlem": 38.47414,
@@ -4446,6 +4526,14 @@
   "boylam": 27.12775,
   "olay": 2,
   "eslesme_uzakligi_km": 0.05
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Tramvay Durağı",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Akçay Caddesi",
@@ -4920,6 +5008,14 @@
   "eslesme_uzakligi_km": 0
  },
  {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Köprü Hizası",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Eşrefpaşa Caddesi",
   "konum": "İkiçeşmelik İnişi",
   "enlem": 38.41432,
@@ -4984,6 +5080,14 @@
   "eslesme_uzakligi_km": 0.02
  },
  {
+  "cadde": "İnönü Caddesi",
+  "konum": "Fahrettin Altay Kavşak İçi",
+  "enlem": 38.39658,
+  "boylam": 27.07153,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Konak Pier Öncesi",
   "enlem": 38.41887,
@@ -5040,12 +5144,12 @@
   "eslesme_uzakligi_km": 0.28
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Güzelyalı Kavşak Öncesi",
-  "enlem": 38.39849,
-  "boylam": 27.0848,
+  "cadde": "Anadolu Caddesi",
+  "konum": "Soğukkuyu Kavşak Sonrası",
+  "enlem": 38.4684,
+  "boylam": 27.12174,
   "olay": 2,
-  "eslesme_uzakligi_km": 0.01
+  "eslesme_uzakligi_km": 0.6
  },
  {
   "cadde": "Ankara Caddesi",
@@ -5056,12 +5160,20 @@
   "eslesme_uzakligi_km": 0.32
  },
  {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Küçükyalı Kavşak Öncesi",
-  "enlem": 38.40706,
-  "boylam": 27.10161,
+  "cadde": "Anadolu Caddesi",
+  "konum": "Adnan Kahveci Kavşak İçi",
+  "enlem": 38.46015,
+  "boylam": 27.16655,
   "olay": 2,
-  "eslesme_uzakligi_km": 0.08
+  "eslesme_uzakligi_km": 0.03
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Bayraklı Belediye Sonrası",
+  "enlem": 38.46504,
+  "boylam": 27.16332,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Konak Tüneli",
@@ -5078,6 +5190,46 @@
   "boylam": 27.12936,
   "olay": 2,
   "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Ayyıldız Kavşak Sonrası",
+  "enlem": 38.48046,
+  "boylam": 27.09152,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Gürçeşme Yol Ayrım Öncesi",
+  "enlem": 38.41037,
+  "boylam": 27.15473,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.2
+ },
+ {
+  "cadde": "Altınyol Caddesi",
+  "konum": "Meles Sonrası",
+  "enlem": 38.44261,
+  "boylam": 27.17074,
+  "olay": 2,
+  "eslesme_uzakligi_km": 2.93
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Şemikler Kavşak Sonrası",
+  "enlem": 38.4779,
+  "boylam": 27.09604,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.28
+ },
+ {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Tepecik Köprü",
+  "enlem": 38.42168,
+  "boylam": 27.1531,
+  "olay": 2,
+  "eslesme_uzakligi_km": 0.3
  },
  {
   "cadde": "Fevzipaşa Bulvarı",
@@ -5442,10 +5594,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Hastane Kavşağı",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 1,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Ankara Caddesi",
@@ -5642,10 +5794,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Kavşağı",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 1,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Cemal Gürsel Caddesi",
@@ -6200,6 +6352,14 @@
   "eslesme_uzakligi_km": 0.28
  },
  {
+  "cadde": "Cumhuriyet Bulvarı",
+  "konum": "Rektörlük Hizası",
+  "enlem": 38.42248,
+  "boylam": 27.13116,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.35
+ },
+ {
   "cadde": "Şair Eşref Bulvarı",
   "konum": "Hocazade Camii Öncesi",
   "enlem": 38.4331,
@@ -6386,8 +6546,8 @@
  {
   "cadde": "Ankara Caddesi",
   "konum": "Türkan Özilhan Devlet Hastanesi Öncesi",
-  "enlem": 38.45792,
-  "boylam": 27.25094,
+  "enlem": 38.45788,
+  "boylam": 27.25095,
   "olay": 1,
   "eslesme_uzakligi_km": 0.03
  },
@@ -6674,10 +6834,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Acil Girişi Önü",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 1,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Anadolu Caddesi",
@@ -7053,7 +7213,7 @@
   "enlem": 38.42248,
   "boylam": 27.13116,
   "olay": 1,
-  "eslesme_uzakligi_km": 0.36
+  "eslesme_uzakligi_km": 0.43
  },
  {
   "cadde": "Ankara Caddesi",
@@ -7173,7 +7333,7 @@
   "enlem": 38.31029,
   "boylam": 27.1424,
   "olay": 1,
-  "eslesme_uzakligi_km": 2.08
+  "eslesme_uzakligi_km": 2.13
  },
  {
   "cadde": "Halil Rıfat Paşa Caddesi",
@@ -7392,14 +7552,6 @@
   "eslesme_uzakligi_km": 0.04
  },
  {
-  "cadde": "Gazi Bulvarı",
-  "konum": "İtfaiye Kavşağı",
-  "enlem": 38.42444,
-  "boylam": 27.13217,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.86
- },
- {
   "cadde": "Menderes Caddesi",
   "konum": "Buca Belediye Hizası",
   "enlem": 38.389,
@@ -7614,14 +7766,6 @@
   "boylam": 27.1644,
   "olay": 1,
   "eslesme_uzakligi_km": 1.61
- },
- {
-  "cadde": "Ankara Caddesi",
-  "konum": "Zafer Payzın",
-  "enlem": 38.44619,
-  "boylam": 27.17581,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.17
  },
  {
   "cadde": "Mimar Sinan Caddesi",
@@ -8344,14 +8488,6 @@
   "eslesme_uzakligi_km": 0
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Çiğli İtfaiye Sonrası",
-  "enlem": 38.4944,
-  "boylam": 27.06168,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0
- },
- {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Konak Tünelleri",
   "enlem": 38.41887,
@@ -8382,14 +8518,6 @@
   "boylam": 27.12673,
   "olay": 1,
   "eslesme_uzakligi_km": 0.34
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Göztepe Tramvay Durağı",
-  "enlem": 38.4003,
-  "boylam": 27.09155,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Cemal Gürsel Caddesi",
@@ -8754,10 +8882,10 @@
  {
   "cadde": "Menderes Caddesi",
   "konum": "Havalimanı Kavşak İçi",
-  "enlem": 38.29329,
-  "boylam": 27.13999,
+  "enlem": 38.29292,
+  "boylam": 27.13982,
   "olay": 1,
-  "eslesme_uzakligi_km": 0.5
+  "eslesme_uzakligi_km": 0.53
  },
  {
   "cadde": "Eşrefpaşa Caddesi",
@@ -8934,14 +9062,6 @@
   "boylam": 27.18124,
   "olay": 1,
   "eslesme_uzakligi_km": 0.17
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Bayraklı Belediye Hizası",
-  "enlem": 38.46504,
-  "boylam": 27.16332,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Kemalpaşa Caddesi",
@@ -9730,10 +9850,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Viyadük Üstü",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 1,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Gazi Osman Paşa bulvarı",
@@ -10410,8 +10530,8 @@
  {
   "cadde": "Ankara Caddesi",
   "konum": "Türkan Özilhan Devlet Hastanesi Hizası",
-  "enlem": 38.45792,
-  "boylam": 27.25094,
+  "enlem": 38.45788,
+  "boylam": 27.25095,
   "olay": 1,
   "eslesme_uzakligi_km": 0.03
  },
@@ -10454,14 +10574,6 @@
   "boylam": 27.13729,
   "olay": 1,
   "eslesme_uzakligi_km": 0.44
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Turan Köprü Hizası",
-  "enlem": 38.46735,
-  "boylam": 27.14962,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Konak Tüneli",
@@ -11088,14 +11200,6 @@
   "eslesme_uzakligi_km": 1.62
  },
  {
-  "cadde": "İnönü Caddesi",
-  "konum": "Fahrettin Altay Kavşak İçi",
-  "enlem": 38.39658,
-  "boylam": 27.07153,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
- },
- {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
   "konum": "Karataş Üst Geçit İçi",
   "enlem": 38.41078,
@@ -11162,10 +11266,10 @@
  {
   "cadde": "Üniversite Caddesi",
   "konum": "Ege Üniversitesi Hastane Kavşak İçi",
-  "enlem": 38.45837,
-  "boylam": 27.21615,
+  "enlem": 38.45827,
+  "boylam": 27.21627,
   "olay": 1,
-  "eslesme_uzakligi_km": 1.11
+  "eslesme_uzakligi_km": 1.1
  },
  {
   "cadde": "Üniversite Caddesi",
@@ -11457,14 +11561,6 @@
  },
  {
   "cadde": "Anadolu Caddesi",
-  "konum": "Soğukkuyu Kavşak Sonrası",
-  "enlem": 38.4684,
-  "boylam": 27.12174,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.6
- },
- {
-  "cadde": "Anadolu Caddesi",
   "konum": "Çiğli Maltepe Kavşak İçi",
   "enlem": 38.4944,
   "boylam": 27.06168,
@@ -11712,44 +11808,12 @@
   "eslesme_uzakligi_km": 0.6
  },
  {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Adnan Kahveci Kavşak İçi",
-  "enlem": 38.46015,
-  "boylam": 27.16655,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.03
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Bayraklı Belediye Sonrası",
-  "enlem": 38.46504,
-  "boylam": 27.16332,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
- },
- {
-  "cadde": "Akçay Caddesi",
-  "konum": "ESBAŞ Alt Geçit Sonrası",
-  "enlem": 38.33674,
-  "boylam": 27.13382,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.02
- },
- {
   "cadde": "Yeşildere Caddesi",
   "konum": "Karabağlar Belediye Öncesi",
   "enlem": 38.39198,
   "boylam": 27.13457,
   "olay": 1,
   "eslesme_uzakligi_km": 0.87
- },
- {
-  "cadde": "Anadolu Caddesi",
-  "konum": "Ayyıldız Kavşak Sonrası",
-  "enlem": 38.48046,
-  "boylam": 27.09152,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.01
  },
  {
   "cadde": "Mustafa Kemal Sahil Bulvarı",
@@ -11768,36 +11832,12 @@
   "eslesme_uzakligi_km": 1.95
  },
  {
-  "cadde": "Konak Tüneli",
-  "konum": "Konak Tünel İçi",
-  "enlem": 38.41576,
-  "boylam": 27.12754,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.11
- },
- {
   "cadde": "Yeşillik Caddesi",
   "konum": "Buca Köprü Yol Ayrımı",
   "enlem": 38.38302,
   "boylam": 27.13486,
   "olay": 1,
   "eslesme_uzakligi_km": 2.94
- },
- {
-  "cadde": "Yeşildere Caddesi",
-  "konum": "Gürçeşme Yol Ayrım Öncesi",
-  "enlem": 38.41037,
-  "boylam": 27.15473,
-  "olay": 1,
-  "eslesme_uzakligi_km": 0.2
- },
- {
-  "cadde": "Mustafa Kemal Sahil Bulvarı",
-  "konum": "Marina Kavşak Sonrası",
-  "enlem": 38.42254,
-  "boylam": 27.13104,
-  "olay": 1,
-  "eslesme_uzakligi_km": 1.26
  },
  {
   "cadde": "Akçay Caddesi",
@@ -11814,5 +11854,213 @@
   "boylam": 27.15214,
   "olay": 1,
   "eslesme_uzakligi_km": 1.17
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "Gaziemir Migros KavşakYan Yolu",
+  "enlem": 38.32582,
+  "boylam": 27.13665,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.29
+ },
+ {
+  "cadde": "Homeros Bulvarı",
+  "konum": "Konak Tünel Öncesi",
+  "enlem": 38.4025,
+  "boylam": 27.14404,
+  "olay": 1,
+  "eslesme_uzakligi_km": 2.12
+ },
+ {
+  "cadde": "Fevzipaşa Bulvarı",
+  "konum": "Konak Pier Üst Geçit Sonrası",
+  "enlem": 38.42248,
+  "boylam": 27.13116,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.15
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "ESBAŞ Alt Geçit İçi",
+  "enlem": 38.33591,
+  "boylam": 27.13407,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Soğukkuyu İlave Şerit Sonrası",
+  "enlem": 38.4684,
+  "boylam": 27.12174,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.6
+ },
+ {
+  "cadde": "Altınyol Caddesi",
+  "konum": "Zafer Payzın",
+  "enlem": 38.4449,
+  "boylam": 27.1712,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.09
+ },
+ {
+  "cadde": "Gazi Bulvarı",
+  "konum": "Çankaya Kavşak Sonrası",
+  "enlem": 38.42402,
+  "boylam": 27.13754,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.06
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Harmandalı Kavşak Öncesi",
+  "enlem": 38.51897,
+  "boylam": 27.03993,
+  "olay": 1,
+  "eslesme_uzakligi_km": 1.85
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Konak Tüneller Öncesi",
+  "enlem": 38.41887,
+  "boylam": 27.12775,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.05
+ },
+ {
+  "cadde": "Eşrefpaşa Caddesi",
+  "konum": "Konak Kestelli Eczacıbaşı Ortaokulu Hizası",
+  "enlem": 38.41312,
+  "boylam": 27.13226,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.56
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Göztepe Kavşak Sonrası",
+  "enlem": 38.4003,
+  "boylam": 27.09155,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Akçay Caddesi",
+  "konum": "Sarnıç Köprü Sonrası",
+  "enlem": 38.31171,
+  "boylam": 27.143,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.15
+ },
+ {
+  "cadde": "Gaziler Caddesi",
+  "konum": "Eşrefpaşa Hastane Öncesi",
+  "enlem": 38.42214,
+  "boylam": 27.14348,
+  "olay": 1,
+  "eslesme_uzakligi_km": 1.95
+ },
+ {
+  "cadde": "Mithatpaşa Caddesi",
+  "konum": "Balçova Kavşak Sonrası",
+  "enlem": 38.39513,
+  "boylam": 27.05791,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.02
+ },
+ {
+  "cadde": "Mürselpaşa Bulvarı",
+  "konum": "Basmane Ayrım Sonrası",
+  "enlem": 38.42397,
+  "boylam": 27.14471,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.12
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Güzelyalı Ayrım Öncesi",
+  "enlem": 38.39849,
+  "boylam": 27.0848,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Kamil Tunca Caddesi",
+  "konum": "Kartal Durak Hizası",
+  "enlem": 38.43231,
+  "boylam": 27.19065,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Yeşillik Caddesi",
+  "konum": "Gürçeşme Yol Ayrım",
+  "enlem": 38.39528,
+  "boylam": 27.13526,
+  "olay": 1,
+  "eslesme_uzakligi_km": 2.32
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Otobüs Durak Hizası",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Naldöken Köprü Sonrası Ek Şerit",
+  "enlem": 38.46651,
+  "boylam": 27.12936,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Turan Otobüs Durak Sonrası",
+  "enlem": 38.46735,
+  "boylam": 27.14962,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
+ },
+ {
+  "cadde": "Yeşildere Caddesi",
+  "konum": "Ballıkuyu Ayrımı",
+  "enlem": 38.41693,
+  "boylam": 27.15518,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.43
+ },
+ {
+  "cadde": "Cumhuriyet Bulvarı",
+  "konum": "AVM Sonrası",
+  "enlem": 38.44028,
+  "boylam": 27.14303,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.36
+ },
+ {
+  "cadde": "Anadolu Caddesi",
+  "konum": "Çiğli İtfaiye",
+  "enlem": 38.4944,
+  "boylam": 27.06168,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0
+ },
+ {
+  "cadde": "Doğuş Caddesi",
+  "konum": "Tınaztepe Kavşak Sonrası",
+  "enlem": 38.37532,
+  "boylam": 27.19201,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.17
+ },
+ {
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "konum": "Üçkuyular Tramvay Karşısı",
+  "enlem": 38.40326,
+  "boylam": 27.07148,
+  "olay": 1,
+  "eslesme_uzakligi_km": 0.01
  }
 ]
