@@ -225727,5 +225727,923 @@
   "istikamet": "Liman",
   "konum": "Naldöken Köprü Sonrası",
   "mudahale_dk": 25
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "08:38",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit Öncesi",
+  "mudahale_dk": 15
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "08:41",
+  "tur": "Arızalı araç",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Konak",
+  "konum": "Naldöken Köprü Altı",
+  "mudahale_dk": 10
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "11:05",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "Basmane Ayrım Sonrası",
+  "mudahale_dk": 55
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "12:02",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit Öncesi",
+  "mudahale_dk": 44
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "12:06",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Karabağlar",
+  "konum": "Hilal Köprü Üstü",
+  "mudahale_dk": 40
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "14:19",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Tepecik Köprü Üstü",
+  "mudahale_dk": 23
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "17:26",
+  "tur": "Arızalı araç",
+  "cadde": "Ankara Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Egemak Köprü Üstü",
+  "mudahale_dk": 26
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "17:53",
+  "tur": "Maddi hasarlı",
+  "cadde": "Şehitler Caddesi",
+  "istikamet": "Alsancak",
+  "konum": "Halkapınar Aktarma Köprü Üstü",
+  "mudahale_dk": 21
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "17:57",
+  "tur": "Arızalı araç",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Marina",
+  "konum": "Karantina Alt Geçit İçi",
+  "mudahale_dk": 21
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "18:12",
+  "tur": "Arızalı araç",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Meles Öncesi",
+  "mudahale_dk": 26
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "18:29",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit İçi",
+  "mudahale_dk": 20
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "19:15",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Buca Yol Ayrım Öncesi",
+  "mudahale_dk": 65
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "19:27",
+  "tur": "Arızalı araç",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Meles Öncesi",
+  "mudahale_dk": 46
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "20:40",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Gaziemir",
+  "konum": "DGM Köprü Sonrası",
+  "mudahale_dk": 22
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "21:04",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Ballıkuyu Üst Geçit Öncesi",
+  "mudahale_dk": 17
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "22:09",
+  "tur": "Maddi hasarlı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Bornova",
+  "konum": "Uçanyol Kavşak Öncesi",
+  "mudahale_dk": 36
+ },
+ {
+  "tarih": "2026-10-23",
+  "saat": "22:12",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "DGM Köprü Üstü",
+  "mudahale_dk": 33
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "11:02",
+  "tur": "Yaralanmalı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit Öncesi",
+  "mudahale_dk": 72
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "12:56",
+  "tur": "Maddi hasarlı",
+  "cadde": "Yeşillik Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Karabağlar Belediye Hizası",
+  "mudahale_dk": 29
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "14:29",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Bornova",
+  "konum": "Mobilya Mağaza Sonrası",
+  "mudahale_dk": 26
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "14:54",
+  "tur": "Maddi hasarlı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Mobilya Mağaza Sonrası",
+  "mudahale_dk": 14
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "15:35",
+  "tur": "Arızalı araç",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Karabağlar",
+  "konum": "DGM Köprü Üstü",
+  "mudahale_dk": 17
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "17:07",
+  "tur": "Yaralanmalı",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Merkez",
+  "konum": "Depo Kavşak İçi",
+  "mudahale_dk": 44
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "17:30",
+  "tur": "Zincirleme",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Tarihi Su Kemerleri Öncesi",
+  "mudahale_dk": null
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "17:41",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Gaziemir Alt Geçit Öncesi",
+  "mudahale_dk": 10
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "17:51",
+  "tur": "Arızalı araç",
+  "cadde": "Ankara Caddesi",
+  "istikamet": "Liman",
+  "konum": "Egemak Köprü Üstü",
+  "mudahale_dk": 19
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "19:25",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Karabağlar",
+  "konum": "DGM Köprü Üstü",
+  "mudahale_dk": 5
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "19:26",
+  "tur": "Arızalı araç",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Marina",
+  "konum": "Karantina Alt Geçit",
+  "mudahale_dk": 40
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "20:51",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Çiğli Belediye Hizası",
+  "mudahale_dk": 17
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "21:02",
+  "tur": "Yaralanmalı",
+  "cadde": "Kemalpaşa Caddesi",
+  "istikamet": "Otogar",
+  "konum": "Işıkkent Polis Şehitliği Hizası",
+  "mudahale_dk": 103
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "22:44",
+  "tur": "Yaralanmalı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Şemikler Kavşak İçi",
+  "mudahale_dk": 49
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "22:53",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Bornova",
+  "konum": "Atatürk Mask Hizası",
+  "mudahale_dk": 31
+ },
+ {
+  "tarih": "2026-10-24",
+  "saat": "23:41",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Bornova",
+  "konum": "Buca Yol Ayrımı",
+  "mudahale_dk": 28
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "01:12",
+  "tur": "Yaralanmalı",
+  "cadde": "Uğur Mumcu Caddesi",
+  "istikamet": "Heykel",
+  "konum": "Dokuz Eylül Eğitim Fakülte Hizası",
+  "mudahale_dk": 20
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "09:23",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Sarnıç Kavşak İçi",
+  "mudahale_dk": 37
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "13:38",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "Hilal Köprü Sonrası",
+  "mudahale_dk": 6
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "15:24",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Sarnıç Alt Geçit",
+  "mudahale_dk": 16
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "15:43",
+  "tur": "Yaralanmalı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Naldöken Köprü Öncesi",
+  "mudahale_dk": 11
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "17:48",
+  "tur": "Yaralanmalı",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Gaziemir Alt Geçit Öncesi",
+  "mudahale_dk": 4
+ },
+ {
+  "tarih": "2026-10-25",
+  "saat": "19:31",
+  "tur": "Yaralanmalı",
+  "cadde": "Mithatpaşa Caddesi",
+  "istikamet": "Balçova",
+  "konum": "Fahrettin AltayMeydanı",
+  "mudahale_dk": 50
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "08:41",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Tepecik Köprü Üstü",
+  "mudahale_dk": 72
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "08:59",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Semt Garajı Öncesi",
+  "mudahale_dk": 14
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "09:07",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Gaziemir Alt Geçit Öncesi",
+  "mudahale_dk": 6
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "09:23",
+  "tur": "Maddi hasarlı",
+  "cadde": "Şehitler Caddesi",
+  "istikamet": "Altındağ",
+  "konum": "Halkapınar Köprü Sonrası",
+  "mudahale_dk": 12
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "10:10",
+  "tur": "Arızalı araç",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Liman",
+  "konum": "Turan Otobüs Durakları Öncesi",
+  "mudahale_dk": 61
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "10:42",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit Öncesi",
+  "mudahale_dk": 29
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "11:14",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Serbest Bölge Alt Geçit Öncesi",
+  "mudahale_dk": 9
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "13:45",
+  "tur": "Yaralanmalı",
+  "cadde": "Gaziler Caddesi",
+  "istikamet": "Tepecik",
+  "konum": "Kemer Alt Geçit İçi",
+  "mudahale_dk": 41
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "16:07",
+  "tur": "Arızalı araç",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Marina",
+  "konum": "Karataş Kavşak Sonrası",
+  "mudahale_dk": 19
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "16:09",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşillik Caddesi",
+  "istikamet": "Konak",
+  "konum": "Kaymakkuyu Kavşak Öncesi",
+  "mudahale_dk": 32
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "17:03",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Gaziemir Alt Geçit Sonrası",
+  "mudahale_dk": 28
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "19:05",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Bornova",
+  "konum": "Hilal Köprü Öncesi",
+  "mudahale_dk": 18
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "19:17",
+  "tur": "Maddi hasarlı",
+  "cadde": "Önder Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Gaziemir Migros Kavşak İçi",
+  "mudahale_dk": 34
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "20:17",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Adnan Kahveci Köprü Altı",
+  "mudahale_dk": 7
+ },
+ {
+  "tarih": "2026-10-26",
+  "saat": "23:17",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Tarihi Su Kemerleri Öncesi",
+  "mudahale_dk": 26
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "08:29",
+  "tur": "Maddi hasarlı",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Naldöken Köprü Sonrası",
+  "mudahale_dk": 8
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "08:51",
+  "tur": "Yaralanmalı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Bayraklı Belediye Sonrası",
+  "mudahale_dk": 33
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "09:37",
+  "tur": "Arızalı araç",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Merkez",
+  "konum": "Sabancı Kültür Merkezi Sonrası",
+  "mudahale_dk": 21
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "09:46",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Su Kemerleri Sonrası",
+  "mudahale_dk": 22
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "13:18",
+  "tur": "Yaralanmalı",
+  "cadde": "Ankara Caddesi",
+  "istikamet": "Kemalpaşa",
+  "konum": "Bölge Metro Hizası",
+  "mudahale_dk": 65
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "13:47",
+  "tur": "Yaralanmalı",
+  "cadde": "Atatürk Caddesi",
+  "istikamet": "Liman",
+  "konum": "Alsancak Tramvay Durağı",
+  "mudahale_dk": 35
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "14:21",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Sarnıç Alt Geçit",
+  "mudahale_dk": 56
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "14:27",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "DGM Köprü Sonrası",
+  "mudahale_dk": 36
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "16:27",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Naldöken Köprü Sonrası",
+  "mudahale_dk": 19
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "17:44",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Semt Garajı Hizası",
+  "mudahale_dk": 1
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "17:45",
+  "tur": "Arızalı araç",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Naldöken Köprü Sonrası",
+  "mudahale_dk": 32
+ },
+ {
+  "tarih": "2026-10-27",
+  "saat": "20:59",
+  "tur": "Maddi hasarlı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Uçanyol Kavşak Öncesi",
+  "mudahale_dk": 8
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "07:21",
+  "tur": "Arızalı araç",
+  "cadde": "Mustafa Kemal Sahil Bulvarı",
+  "istikamet": "Merkez",
+  "konum": "Karantina Alt Geçit Sonrası",
+  "mudahale_dk": null
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "07:21",
+  "tur": "Arızalı araç",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Su Kemerleri Öncesi",
+  "mudahale_dk": 1
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "07:38",
+  "tur": "Arızalı araç",
+  "cadde": "Liman Caddesi",
+  "istikamet": "Konak",
+  "konum": "Alsancak Gar Önü",
+  "mudahale_dk": null
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "07:41",
+  "tur": "Arızalı araç",
+  "cadde": "Ankara Caddesi",
+  "istikamet": "Kemalpaşa",
+  "konum": "Üniversite Viyadük",
+  "mudahale_dk": null
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "13:19",
+  "tur": "Maddi hasarlı",
+  "cadde": "Yüzbaşı İbrahim Hakkı Caddesi",
+  "istikamet": "Smyrna",
+  "konum": "Adnan Kahveci Köprü Sonrası",
+  "mudahale_dk": 53
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "14:21",
+  "tur": "Arızalı araç",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Bayraklı Belediye Hizası",
+  "mudahale_dk": 24
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "17:05",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit Sonrası",
+  "mudahale_dk": 11
+ },
+ {
+  "tarih": "2026-10-28",
+  "saat": "23:47",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşillik Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Gediz Kavşak İçi",
+  "mudahale_dk": 296
+ },
+ {
+  "tarih": "2026-10-29",
+  "saat": "04:43",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşillik Caddesi",
+  "istikamet": "Gaziemir",
+  "konum": "Gediz Kavşak İçi",
+  "mudahale_dk": 64
+ },
+ {
+  "tarih": "2026-10-29",
+  "saat": "14:49",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Çiğli",
+  "konum": "Naldöken Köprü Altı",
+  "mudahale_dk": 20
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "07:21",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Konak",
+  "konum": "Çiğli Alt Geçit Öncesi",
+  "mudahale_dk": 32
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "07:53",
+  "tur": "Yaralanmalı",
+  "cadde": "Altınyol Caddesi",
+  "istikamet": "Konak",
+  "konum": "Adnan Kahveci Köprü Sonrası",
+  "mudahale_dk": 17
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "08:11",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "DGM Köprü Öncesi",
+  "mudahale_dk": 8
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "11:54",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Bornova",
+  "konum": "Hilal Köprü Üstü",
+  "mudahale_dk": 15
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "12:08",
+  "tur": "Arızalı araç",
+  "cadde": "Kazım Karabekir Caddesi",
+  "istikamet": "Konak",
+  "konum": "Hükümet Konağı",
+  "mudahale_dk": 14
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "14:22",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Serbest Bölge Alt Geçit Sonrası",
+  "mudahale_dk": 7
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "14:25",
+  "tur": "Maddi hasarlı",
+  "cadde": "Homeros Bulvarı",
+  "istikamet": "Konak",
+  "konum": "Uçanyol Kavşak İçi",
+  "mudahale_dk": 36
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "15:41",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Serbest Bölge Alt Geçit",
+  "mudahale_dk": 39
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "15:58",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Gaziemir Alt Geçit",
+  "mudahale_dk": 28
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "17:43",
+  "tur": "Arızalı araç",
+  "cadde": "Halil Rıfat Paşa",
+  "istikamet": "Konak",
+  "konum": "Konak Tünel Çıkışı",
+  "mudahale_dk": 14
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "18:18",
+  "tur": "Arızalı araç",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Karabağlar",
+  "konum": "DGM Köprü Sonrası",
+  "mudahale_dk": 28
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "20:27",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Havaalanı Kavşak Öncesi",
+  "mudahale_dk": 80
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "21:49",
+  "tur": "Yaralanmalı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Menemen",
+  "konum": "Çiğli İtfaiye Hizası",
+  "mudahale_dk": 27
+ },
+ {
+  "tarih": "2026-10-30",
+  "saat": "22:06",
+  "tur": "Yaralanmalı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Konak",
+  "konum": "Çiğli İtfaiye Hizası",
+  "mudahale_dk": 36
+ },
+ {
+  "tarih": "2026-10-31",
+  "saat": "14:35",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşildere Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Atatürk Mask Hizası",
+  "mudahale_dk": 15
+ },
+ {
+  "tarih": "2026-10-31",
+  "saat": "14:35",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Naldöken Köprü Altı",
+  "mudahale_dk": 19
+ },
+ {
+  "tarih": "2026-10-31",
+  "saat": "14:54",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Serbest Bölge Alt Geçit",
+  "mudahale_dk": 58
+ },
+ {
+  "tarih": "2026-10-31",
+  "saat": "15:09",
+  "tur": "Arızalı araç",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Havalimanı",
+  "konum": "Gaziemir Alt Geçit Öncesi",
+  "mudahale_dk": 43
+ },
+ {
+  "tarih": "2026-10-31",
+  "saat": "20:07",
+  "tur": "Yaralanmalı",
+  "cadde": "Yeşillik Caddesi",
+  "istikamet": "Karabağlar",
+  "konum": "Karabağlar Belediye Önü",
+  "mudahale_dk": 56
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "12:35",
+  "tur": "Maddi hasarlı",
+  "cadde": "Anadolu Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Ayyıldız Kavşak İçi",
+  "mudahale_dk": 31
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "17:35",
+  "tur": "Maddi hasarlı",
+  "cadde": "Mürselpaşa Bulvarı",
+  "istikamet": "Karabağlar",
+  "konum": "DGM Köprü Öncesi",
+  "mudahale_dk": 20
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "17:43",
+  "tur": "Maddi hasarlı",
+  "cadde": "Ankara Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Zafer Payzın Köprü",
+  "mudahale_dk": 65
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "18:49",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Serbest Bölge Alt Geçit",
+  "mudahale_dk": 9
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "21:23",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Gaziemir Alt Geçit Öncesi",
+  "mudahale_dk": 7
+ },
+ {
+  "tarih": "2026-11-01",
+  "saat": "22:59",
+  "tur": "Maddi hasarlı",
+  "cadde": "Akçay Caddesi",
+  "istikamet": "Merkez",
+  "konum": "Gediz Kavşak İçi",
+  "mudahale_dk": null
  }
 ]

@@ -203,34 +203,34 @@
    "kaynak": "https://acikveri.bizizmir.com/dataset/izmir-ili-arizali-kazali-arac-verileri",
    "kaynakKurum": "İzmir Büyükşehir Belediyesi",
    "kaynakLisans": "İzmir Açık Veri Lisansı",
-   "kaynakGuncelleme": "2026-10-23",
+   "kaynakGuncelleme": "2026-11-02",
    "kapsam": {
     "ilk": "2021-12-01",
-    "son": "2026-10-22",
-    "kayit": 25081,
-    "cadde": 189
+    "son": "2026-11-01",
+    "kayit": 25183,
+    "cadde": 191
    },
    "ekLisans": "mevki-konumlari dosyaları OpenStreetMap türevidir ve ODbL ile paylaşılır (© OpenStreetMap katkıcıları)",
    "dosyalar": [
     {
      "yol": "izmir/izmir-kaza-ariza-olaylari.csv",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/izmir/izmir-kaza-ariza-olaylari.csv",
-     "boyutKB": 2151
+     "boyutKB": 2160
     },
     {
      "yol": "izmir/izmir-kaza-ariza-olaylari.json",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/izmir/izmir-kaza-ariza-olaylari.json",
-     "boyutKB": 4821
+     "boyutKB": 4840
     },
     {
      "yol": "izmir/mevki-konumlari.csv",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/izmir/mevki-konumlari.csv",
-     "boyutKB": 104
+     "boyutKB": 105
     },
     {
      "yol": "izmir/mevki-konumlari.json",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/izmir/mevki-konumlari.json",
-     "boyutKB": 244
+     "boyutKB": 246
     }
    ]
   }
