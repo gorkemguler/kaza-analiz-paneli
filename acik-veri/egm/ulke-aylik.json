@@ -208,5 +208,26 @@
   "yerlesim_yeri_disi_maddi_hasarli_kaza": 4669,
   "yerlesim_yeri_disi_olu": 105,
   "yerlesim_yeri_disi_yarali": 6969
+ },
+ {
+  "donem": "2026-10",
+  "toplam_kaza": 59211,
+  "olumlu_kaza": 162,
+  "yaralanmali_kaza": 24704,
+  "maddi_hasarli_kaza": 34345,
+  "olu": 207,
+  "yarali": 34449,
+  "yerlesim_yeri_toplam_kaza": 50933,
+  "yerlesim_yeri_olumlu_kaza": 63,
+  "yerlesim_yeri_yaralanmali_kaza": 21294,
+  "yerlesim_yeri_maddi_hasarli_kaza": 29576,
+  "yerlesim_yeri_olu": 69,
+  "yerlesim_yeri_yarali": 27960,
+  "yerlesim_yeri_disi_toplam_kaza": 8278,
+  "yerlesim_yeri_disi_olumlu_kaza": 99,
+  "yerlesim_yeri_disi_yaralanmali_kaza": 3410,
+  "yerlesim_yeri_disi_maddi_hasarli_kaza": 4769,
+  "yerlesim_yeri_disi_olu": 138,
+  "yerlesim_yeri_disi_yarali": 6489
  }
 ]

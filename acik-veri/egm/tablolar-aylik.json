@@ -4018,5 +4018,407 @@
   "tablo": "diger_ekip_faaliyetleri",
   "kalem": "Trafikten Men Edilen Araç Sayısı",
   "sayi": 205837
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Karşılıklı Çarpışma",
+  "sayi": 1341
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Arkadan Çarpma",
+  "sayi": 2941
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Yandan Çarpma",
+  "sayi": 8857
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Yan Yana Çarpışma",
+  "sayi": 523
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Duran Araca Çarpma",
+  "sayi": 351
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Zincirleme Çarpışma",
+  "sayi": 125
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Çoklu Çarpışma",
+  "sayi": 158
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Engel/Cisim ile Çarpışma",
+  "sayi": 1000
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Yayaya Çarpma",
+  "sayi": 3539
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Hayvana Çarpma",
+  "sayi": 113
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Devrilme/Savrulma/Takla",
+  "sayi": 3493
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Yoldan Çıkma",
+  "sayi": 1985
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Araçtan Insan Düşmesi",
+  "sayi": 155
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Araçtan Cisim Düşmesi",
+  "sayi": 14
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kaza_olus_sekli",
+  "kalem": "Park etmis araca çarpma",
+  "sayi": 271
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_sayisi",
+  "kalem": "Tek Araçlı",
+  "sayi": 9503
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_sayisi",
+  "kalem": "İki Araçlı",
+  "sayi": 13815
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_sayisi",
+  "kalem": "Çok Araçlı",
+  "sayi": 1548
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kusur_unsurlari",
+  "kalem": "SÜRÜCÜ",
+  "sayi": 26744
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kusur_unsurlari",
+  "kalem": "YAYA",
+  "sayi": 2363
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kusur_unsurlari",
+  "kalem": "YOLCU",
+  "sayi": 166
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kusur_unsurlari",
+  "kalem": "ARAÇ",
+  "sayi": 277
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "kusur_unsurlari",
+  "kalem": "YOL",
+  "sayi": 149
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Araç hızını yol, hava ve trafiğin gerektirdiği şartlara uydurmamak",
+  "sayi": 9566
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Kavşak,geçit ve kaplamanın dar old.yerlerde geçiş önc.uymamak",
+  "sayi": 4861
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Şerit izleme ve değiştirme kural.uymamak",
+  "sayi": 2350
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Arkadan Çarpma",
+  "sayi": 2680
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Doğrultu Değiştirme (dönüş) kurallarına uymamak",
+  "sayi": 2298
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Manevraları düzenleyen genel şartlara uymamak",
+  "sayi": 1202
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Kırmızı ışık veya görevlinin dur işaretinde durmamak",
+  "sayi": 531
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Taşıt giremez trafik işareti bulunan yerlere girmek",
+  "sayi": 918
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Trafik güvenliği ile ilgili diğer kurallara uymamak",
+  "sayi": 580
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Yaya ve okul geçitlerinde yavaşlamamak, yayalara geçiş hakkı vermemek",
+  "sayi": 386
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Alkollü olarak araç kullanmak",
+  "sayi": 118
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Aşırı hızla araç kullanmak",
+  "sayi": 101
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Geçme yasağı olan yerlerden geçmek",
+  "sayi": 390
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "Hatalı şekilde veya yasak olan yerlere park etmek",
+  "sayi": 150
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "surucu_kusurlari",
+  "kalem": "DİĞER",
+  "sayi": 613
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Bisiklet",
+  "sayi": 820
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "At Arabası",
+  "sayi": 0
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Motorlu Bisiklet",
+  "sayi": 3844
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Motosiklet",
+  "sayi": 9304
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Otomobil",
+  "sayi": 18861
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Minibüs",
+  "sayi": 844
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Kamyonet",
+  "sayi": 5081
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Kamyon",
+  "sayi": 666
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Çekici",
+  "sayi": 903
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Otobüs",
+  "sayi": 618
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Traktör",
+  "sayi": 288
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Arazi Taşıtı",
+  "sayi": 5
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Özel Amaçlı",
+  "sayi": 74
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "İş Makinesi",
+  "sayi": 52
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Ambulans",
+  "sayi": 29
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Tanker",
+  "sayi": 8
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Tren",
+  "sayi": 3
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Tramvay",
+  "sayi": 10
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "karisan_arac_cinsi",
+  "kalem": "Diğer",
+  "sayi": 732
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "trafik_cezalari",
+  "kalem": "Yayalara Uygulanan",
+  "sayi": 365
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "trafik_cezalari",
+  "kalem": "Yolculara Uygulanan",
+  "sayi": 10623
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "trafik_cezalari",
+  "kalem": "Sürücülere Uygulanan",
+  "sayi": 391060
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "trafik_cezalari",
+  "kalem": "Araç Plakasına Uygulanan",
+  "sayi": 1983180
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "Alkollü Olarak Araç Kullanan",
+  "sayi": 19818
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "100 Ceza Puanını Dolduran",
+  "sayi": 597
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "51. Madde (Hız İhlali)",
+  "sayi": 318
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "Diğer İşlemler",
+  "sayi": 11833
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "Mülki Amire Sevk Edilen Sür. Sayısı",
+  "sayi": 13
+ },
+ {
+  "donem": "2026-10",
+  "tablo": "diger_ekip_faaliyetleri",
+  "kalem": "Trafikten Men Edilen Araç Sayısı",
+  "sayi": 210040
  }
 ]

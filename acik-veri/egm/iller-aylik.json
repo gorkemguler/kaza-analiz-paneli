@@ -8098,5 +8098,815 @@
   "olu": 5,
   "yarali": 258,
   "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 1,
+  "il": "Adana",
+  "olumlu_yaralanmali_kaza": 592,
+  "maddi_hasarli_kaza": 602,
+  "olu": 2,
+  "yarali": 836,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 2,
+  "il": "Adıyaman",
+  "olumlu_yaralanmali_kaza": 208,
+  "maddi_hasarli_kaza": 169,
+  "olu": 2,
+  "yarali": 320,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 3,
+  "il": "Afyonkarahisar",
+  "olumlu_yaralanmali_kaza": 222,
+  "maddi_hasarli_kaza": 287,
+  "olu": 5,
+  "yarali": 380,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 4,
+  "il": "Ağrı",
+  "olumlu_yaralanmali_kaza": 94,
+  "maddi_hasarli_kaza": 100,
+  "olu": 2,
+  "yarali": 168,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 5,
+  "il": "Amasya",
+  "olumlu_yaralanmali_kaza": 155,
+  "maddi_hasarli_kaza": 145,
+  "olu": 0,
+  "yarali": 246,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 6,
+  "il": "Ankara",
+  "olumlu_yaralanmali_kaza": 1603,
+  "maddi_hasarli_kaza": 6672,
+  "olu": 12,
+  "yarali": 2135,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 7,
+  "il": "Antalya",
+  "olumlu_yaralanmali_kaza": 1104,
+  "maddi_hasarli_kaza": 1067,
+  "olu": 6,
+  "yarali": 1487,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 8,
+  "il": "Artvin",
+  "olumlu_yaralanmali_kaza": 48,
+  "maddi_hasarli_kaza": 23,
+  "olu": 0,
+  "yarali": 73,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 9,
+  "il": "Aydın",
+  "olumlu_yaralanmali_kaza": 449,
+  "maddi_hasarli_kaza": 346,
+  "olu": 3,
+  "yarali": 625,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 10,
+  "il": "Balıkesir",
+  "olumlu_yaralanmali_kaza": 466,
+  "maddi_hasarli_kaza": 426,
+  "olu": 3,
+  "yarali": 634,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 11,
+  "il": "Bilecik",
+  "olumlu_yaralanmali_kaza": 74,
+  "maddi_hasarli_kaza": 81,
+  "olu": 1,
+  "yarali": 98,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 12,
+  "il": "Bingöl",
+  "olumlu_yaralanmali_kaza": 86,
+  "maddi_hasarli_kaza": 94,
+  "olu": 2,
+  "yarali": 164,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 13,
+  "il": "Bitlis",
+  "olumlu_yaralanmali_kaza": 61,
+  "maddi_hasarli_kaza": 86,
+  "olu": 0,
+  "yarali": 118,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 14,
+  "il": "Bolu",
+  "olumlu_yaralanmali_kaza": 130,
+  "maddi_hasarli_kaza": 159,
+  "olu": 1,
+  "yarali": 212,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 15,
+  "il": "Burdur",
+  "olumlu_yaralanmali_kaza": 144,
+  "maddi_hasarli_kaza": 98,
+  "olu": 3,
+  "yarali": 244,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 16,
+  "il": "Bursa",
+  "olumlu_yaralanmali_kaza": 783,
+  "maddi_hasarli_kaza": 1493,
+  "olu": 4,
+  "yarali": 1058,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 17,
+  "il": "Çanakkale",
+  "olumlu_yaralanmali_kaza": 188,
+  "maddi_hasarli_kaza": 174,
+  "olu": 4,
+  "yarali": 250,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 18,
+  "il": "Çankırı",
+  "olumlu_yaralanmali_kaza": 86,
+  "maddi_hasarli_kaza": 124,
+  "olu": 7,
+  "yarali": 137,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 19,
+  "il": "Çorum",
+  "olumlu_yaralanmali_kaza": 226,
+  "maddi_hasarli_kaza": 316,
+  "olu": 7,
+  "yarali": 353,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 20,
+  "il": "Denizli",
+  "olumlu_yaralanmali_kaza": 375,
+  "maddi_hasarli_kaza": 564,
+  "olu": 3,
+  "yarali": 511,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 21,
+  "il": "Diyarbakır",
+  "olumlu_yaralanmali_kaza": 357,
+  "maddi_hasarli_kaza": 499,
+  "olu": 1,
+  "yarali": 569,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 22,
+  "il": "Edirne",
+  "olumlu_yaralanmali_kaza": 86,
+  "maddi_hasarli_kaza": 102,
+  "olu": 0,
+  "yarali": 137,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 23,
+  "il": "Elazığ",
+  "olumlu_yaralanmali_kaza": 161,
+  "maddi_hasarli_kaza": 214,
+  "olu": 5,
+  "yarali": 230,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 24,
+  "il": "Erzincan",
+  "olumlu_yaralanmali_kaza": 119,
+  "maddi_hasarli_kaza": 106,
+  "olu": 1,
+  "yarali": 169,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 25,
+  "il": "Erzurum",
+  "olumlu_yaralanmali_kaza": 152,
+  "maddi_hasarli_kaza": 268,
+  "olu": 3,
+  "yarali": 224,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 26,
+  "il": "Eskişehir",
+  "olumlu_yaralanmali_kaza": 283,
+  "maddi_hasarli_kaza": 276,
+  "olu": 3,
+  "yarali": 389,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 27,
+  "il": "Gaziantep",
+  "olumlu_yaralanmali_kaza": 558,
+  "maddi_hasarli_kaza": 433,
+  "olu": 3,
+  "yarali": 813,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 28,
+  "il": "Giresun",
+  "olumlu_yaralanmali_kaza": 125,
+  "maddi_hasarli_kaza": 108,
+  "olu": 0,
+  "yarali": 179,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 29,
+  "il": "Gümüşhane",
+  "olumlu_yaralanmali_kaza": 30,
+  "maddi_hasarli_kaza": 48,
+  "olu": 1,
+  "yarali": 48,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 30,
+  "il": "Hakkari",
+  "olumlu_yaralanmali_kaza": 48,
+  "maddi_hasarli_kaza": 35,
+  "olu": 0,
+  "yarali": 112,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 31,
+  "il": "Hatay",
+  "olumlu_yaralanmali_kaza": 682,
+  "maddi_hasarli_kaza": 335,
+  "olu": 1,
+  "yarali": 921,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 32,
+  "il": "Isparta",
+  "olumlu_yaralanmali_kaza": 204,
+  "maddi_hasarli_kaza": 108,
+  "olu": 1,
+  "yarali": 316,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 33,
+  "il": "Mersin",
+  "olumlu_yaralanmali_kaza": 719,
+  "maddi_hasarli_kaza": 431,
+  "olu": 7,
+  "yarali": 977,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 34,
+  "il": "İstanbul",
+  "olumlu_yaralanmali_kaza": 3486,
+  "maddi_hasarli_kaza": 6039,
+  "olu": 8,
+  "yarali": 4167,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 35,
+  "il": "İzmir",
+  "olumlu_yaralanmali_kaza": 1161,
+  "maddi_hasarli_kaza": 2170,
+  "olu": 7,
+  "yarali": 1439,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 36,
+  "il": "Kars",
+  "olumlu_yaralanmali_kaza": 57,
+  "maddi_hasarli_kaza": 76,
+  "olu": 0,
+  "yarali": 97,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 37,
+  "il": "Kastamonu",
+  "olumlu_yaralanmali_kaza": 122,
+  "maddi_hasarli_kaza": 119,
+  "olu": 2,
+  "yarali": 177,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 38,
+  "il": "Kayseri",
+  "olumlu_yaralanmali_kaza": 540,
+  "maddi_hasarli_kaza": 391,
+  "olu": 7,
+  "yarali": 824,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 39,
+  "il": "Kırklareli",
+  "olumlu_yaralanmali_kaza": 92,
+  "maddi_hasarli_kaza": 113,
+  "olu": 1,
+  "yarali": 123,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 40,
+  "il": "Kırşehir",
+  "olumlu_yaralanmali_kaza": 91,
+  "maddi_hasarli_kaza": 85,
+  "olu": 2,
+  "yarali": 134,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 41,
+  "il": "Kocaeli",
+  "olumlu_yaralanmali_kaza": 667,
+  "maddi_hasarli_kaza": 990,
+  "olu": 2,
+  "yarali": 831,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 42,
+  "il": "Konya",
+  "olumlu_yaralanmali_kaza": 811,
+  "maddi_hasarli_kaza": 842,
+  "olu": 8,
+  "yarali": 1171,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 43,
+  "il": "Kütahya",
+  "olumlu_yaralanmali_kaza": 168,
+  "maddi_hasarli_kaza": 163,
+  "olu": 1,
+  "yarali": 255,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 44,
+  "il": "Malatya",
+  "olumlu_yaralanmali_kaza": 215,
+  "maddi_hasarli_kaza": 209,
+  "olu": 3,
+  "yarali": 351,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 45,
+  "il": "Manisa",
+  "olumlu_yaralanmali_kaza": 528,
+  "maddi_hasarli_kaza": 537,
+  "olu": 15,
+  "yarali": 744,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 46,
+  "il": "Kahramanmaraş",
+  "olumlu_yaralanmali_kaza": 339,
+  "maddi_hasarli_kaza": 302,
+  "olu": 3,
+  "yarali": 476,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 47,
+  "il": "Mardin",
+  "olumlu_yaralanmali_kaza": 174,
+  "maddi_hasarli_kaza": 147,
+  "olu": 5,
+  "yarali": 261,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 48,
+  "il": "Muğla",
+  "olumlu_yaralanmali_kaza": 505,
+  "maddi_hasarli_kaza": 508,
+  "olu": 3,
+  "yarali": 682,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 49,
+  "il": "Muş",
+  "olumlu_yaralanmali_kaza": 53,
+  "maddi_hasarli_kaza": 78,
+  "olu": 3,
+  "yarali": 83,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 50,
+  "il": "Nevşehir",
+  "olumlu_yaralanmali_kaza": 159,
+  "maddi_hasarli_kaza": 196,
+  "olu": 6,
+  "yarali": 229,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 51,
+  "il": "Niğde",
+  "olumlu_yaralanmali_kaza": 146,
+  "maddi_hasarli_kaza": 174,
+  "olu": 2,
+  "yarali": 206,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 52,
+  "il": "Ordu",
+  "olumlu_yaralanmali_kaza": 280,
+  "maddi_hasarli_kaza": 370,
+  "olu": 1,
+  "yarali": 382,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 53,
+  "il": "Rize",
+  "olumlu_yaralanmali_kaza": 102,
+  "maddi_hasarli_kaza": 116,
+  "olu": 0,
+  "yarali": 144,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 54,
+  "il": "Sakarya",
+  "olumlu_yaralanmali_kaza": 336,
+  "maddi_hasarli_kaza": 312,
+  "olu": 6,
+  "yarali": 437,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 55,
+  "il": "Samsun",
+  "olumlu_yaralanmali_kaza": 526,
+  "maddi_hasarli_kaza": 619,
+  "olu": 0,
+  "yarali": 712,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 56,
+  "il": "Siirt",
+  "olumlu_yaralanmali_kaza": 79,
+  "maddi_hasarli_kaza": 72,
+  "olu": 0,
+  "yarali": 108,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 57,
+  "il": "Sinop",
+  "olumlu_yaralanmali_kaza": 78,
+  "maddi_hasarli_kaza": 48,
+  "olu": 2,
+  "yarali": 121,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 58,
+  "il": "Sivas",
+  "olumlu_yaralanmali_kaza": 191,
+  "maddi_hasarli_kaza": 205,
+  "olu": 0,
+  "yarali": 329,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 59,
+  "il": "Tekirdağ",
+  "olumlu_yaralanmali_kaza": 400,
+  "maddi_hasarli_kaza": 524,
+  "olu": 3,
+  "yarali": 523,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 60,
+  "il": "Tokat",
+  "olumlu_yaralanmali_kaza": 249,
+  "maddi_hasarli_kaza": 219,
+  "olu": 1,
+  "yarali": 341,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 61,
+  "il": "Trabzon",
+  "olumlu_yaralanmali_kaza": 236,
+  "maddi_hasarli_kaza": 312,
+  "olu": 3,
+  "yarali": 307,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 62,
+  "il": "Tunceli",
+  "olumlu_yaralanmali_kaza": 17,
+  "maddi_hasarli_kaza": 22,
+  "olu": 1,
+  "yarali": 47,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 63,
+  "il": "Şanlıurfa",
+  "olumlu_yaralanmali_kaza": 372,
+  "maddi_hasarli_kaza": 372,
+  "olu": 6,
+  "yarali": 555,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 64,
+  "il": "Uşak",
+  "olumlu_yaralanmali_kaza": 142,
+  "maddi_hasarli_kaza": 171,
+  "olu": 5,
+  "yarali": 206,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 65,
+  "il": "Van",
+  "olumlu_yaralanmali_kaza": 170,
+  "maddi_hasarli_kaza": 196,
+  "olu": 1,
+  "yarali": 309,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 66,
+  "il": "Yozgat",
+  "olumlu_yaralanmali_kaza": 135,
+  "maddi_hasarli_kaza": 112,
+  "olu": 2,
+  "yarali": 235,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 67,
+  "il": "Zonguldak",
+  "olumlu_yaralanmali_kaza": 175,
+  "maddi_hasarli_kaza": 127,
+  "olu": 0,
+  "yarali": 242,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 68,
+  "il": "Aksaray",
+  "olumlu_yaralanmali_kaza": 129,
+  "maddi_hasarli_kaza": 288,
+  "olu": 1,
+  "yarali": 199,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 69,
+  "il": "Bayburt",
+  "olumlu_yaralanmali_kaza": 27,
+  "maddi_hasarli_kaza": 23,
+  "olu": 0,
+  "yarali": 36,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 70,
+  "il": "Karaman",
+  "olumlu_yaralanmali_kaza": 104,
+  "maddi_hasarli_kaza": 64,
+  "olu": 0,
+  "yarali": 148,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 71,
+  "il": "Kırıkkale",
+  "olumlu_yaralanmali_kaza": 99,
+  "maddi_hasarli_kaza": 153,
+  "olu": 0,
+  "yarali": 158,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 72,
+  "il": "Batman",
+  "olumlu_yaralanmali_kaza": 145,
+  "maddi_hasarli_kaza": 174,
+  "olu": 0,
+  "yarali": 222,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 73,
+  "il": "Şırnak",
+  "olumlu_yaralanmali_kaza": 93,
+  "maddi_hasarli_kaza": 82,
+  "olu": 1,
+  "yarali": 137,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 74,
+  "il": "Bartın",
+  "olumlu_yaralanmali_kaza": 58,
+  "maddi_hasarli_kaza": 58,
+  "olu": 0,
+  "yarali": 75,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 75,
+  "il": "Ardahan",
+  "olumlu_yaralanmali_kaza": 15,
+  "maddi_hasarli_kaza": 33,
+  "olu": 0,
+  "yarali": 41,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 76,
+  "il": "Iğdır",
+  "olumlu_yaralanmali_kaza": 60,
+  "maddi_hasarli_kaza": 56,
+  "olu": 0,
+  "yarali": 81,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 77,
+  "il": "Yalova",
+  "olumlu_yaralanmali_kaza": 93,
+  "maddi_hasarli_kaza": 107,
+  "olu": 1,
+  "yarali": 131,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 78,
+  "il": "Karabük",
+  "olumlu_yaralanmali_kaza": 87,
+  "maddi_hasarli_kaza": 89,
+  "olu": 0,
+  "yarali": 111,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 79,
+  "il": "Kilis",
+  "olumlu_yaralanmali_kaza": 71,
+  "maddi_hasarli_kaza": 9,
+  "olu": 0,
+  "yarali": 100,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 80,
+  "il": "Osmaniye",
+  "olumlu_yaralanmali_kaza": 304,
+  "maddi_hasarli_kaza": 147,
+  "olu": 1,
+  "yarali": 395,
+  "hesaplanan_alan": null
+ },
+ {
+  "donem": "2026-10",
+  "plaka": 81,
+  "il": "Düzce",
+  "olumlu_yaralanmali_kaza": 161,
+  "maddi_hasarli_kaza": 137,
+  "olu": 1,
+  "yarali": 234,
+  "hesaplanan_alan": null
  }
 ]
