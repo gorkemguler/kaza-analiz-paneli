@@ -13,8 +13,8 @@
    "kaynakKurum": "Emniyet Genel Müdürlüğü Trafik Başkanlığı",
    "donemler": {
     "ilk": "2025-12",
-    "son": "2026-10",
-    "adet": 11
+    "son": "2026-11",
+    "adet": 12
    },
    "dosyalar": [
     {
@@ -73,14 +73,19 @@
      "boyutKB": 30
     },
     {
+     "yol": "egm/bultenler/2026-11.json",
+     "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/bultenler/2026-11.json",
+     "boyutKB": 30
+    },
+    {
      "yol": "egm/iller-aylik.csv",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/iller-aylik.csv",
-     "boyutKB": 31
+     "boyutKB": 33
     },
     {
      "yol": "egm/iller-aylik.json",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/iller-aylik.json",
-     "boyutKB": 158
+     "boyutKB": 172
     },
     {
      "yol": "egm/ulke-aylik.csv",
@@ -90,17 +95,17 @@
     {
      "yol": "egm/ulke-aylik.json",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/ulke-aylik.json",
-     "boyutKB": 7
+     "boyutKB": 8
     },
     {
      "yol": "egm/tablolar-aylik.csv",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/tablolar-aylik.csv",
-     "boyutKB": 40
+     "boyutKB": 43
     },
     {
      "yol": "egm/tablolar-aylik.json",
      "url": "https://raw.githubusercontent.com/gorkemguler/kaza-analiz-paneli/main/acik-veri/egm/tablolar-aylik.json",
-     "boyutKB": 82
+     "boyutKB": 89
     }
    ]
   },
